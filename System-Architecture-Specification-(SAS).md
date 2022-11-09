@@ -1,1 +1,1 @@
-The SAS can be found [here](PROJECT/SAS/TINF21C_SAS_Team_1_v1.0.docx).
+The SAS can be found [here](https://github.com/mercal03/TINF21C_Team1_AAS-Server-Webclient/blob/7891fc4966add5c5405092b76214fc22b4f2b5b4/PROJECT/SAS/TINF21C_SAS_Team_1_v1.0.docx).
