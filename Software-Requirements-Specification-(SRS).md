@@ -1,1 +1,1 @@
-The SRS can be found [here](PROJECT/CRS/TINF21C_CRS_Team_1_v2.0.pdf).
+The SRS can be found [here](https://github.com/mercal03/TINF21C_Team1_AAS-Server-Webclient/blob/362455ab0d697b313f39d87edd3f560c1ac87af6/PROJECT/CRS/TINF21C_CRS_Team_1_v2.0.pdf).
