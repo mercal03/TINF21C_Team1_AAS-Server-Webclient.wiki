@@ -31,5 +31,5 @@ The JavaScript fetch API is used to do the requests to the AASX server when the 
 {
 }
 ```
-A further request is then sent to the server for each submodel of an asset. These submodels are requestsd from `<serverAddress>/shells...`. This request returns all data to the requested submodel. A JSON of every asset and every submodel is locally stored in the browser after all requests are finished.
+A further request is then sent to the server for each submodel of an asset. These submodels are requestsd from `<serverAddress>/shells/assetID/submodels/submodelID/submodel`. This request returns all data to the requested submodel. A JSON of every asset and every submodel is locally stored in the browser after all requests are finished.
 # 7 Module Tests
