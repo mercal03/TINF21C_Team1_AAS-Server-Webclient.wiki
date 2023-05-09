@@ -18,7 +18,7 @@
 - [7 Module Tests](#7-Module-Tests)
 
 # 1 Scope
-This module focuses on searching and filtering assets. 
+- This module focuses on searching and filtering assets. 
 # 2 Glossary
 # 3 Module Requirements
 ## 3.1 User View
