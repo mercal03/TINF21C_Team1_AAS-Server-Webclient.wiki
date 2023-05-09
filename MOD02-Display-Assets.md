@@ -8,4 +8,13 @@ Table of Contents
 7. Module Tests
 
 # Implementation
-The assets are stored in a JSON including the asset-data and submodels. A button with the assets name is generated for each asset from the JSON. When clicking on a button the asset will be opened and the asset is displayed with every detail and submodel. A button with the submodels name is generated for each submodel of the asset. 
+The assets are stored in a JSON including the asset-data and submodels.
+`{
+    "idShort": "Norgren_B84G_4GK_AP3_RME",
+    "id": "https://www.norgren.com/ids/aas/4DEF2ED7",
+    "idEncoded": "aHR0cHM6Ly93d3cubm9yZ3Jlbi5jb20vaWRzL2Fhcy80REVGMkVENw==",
+    "apiVersion": 3,
+    "Nameplate": {Data},
+    "ArticleInformation": {Data},
+    More Submodels
+}`
