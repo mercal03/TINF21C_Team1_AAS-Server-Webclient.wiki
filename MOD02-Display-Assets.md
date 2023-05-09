@@ -3,6 +3,7 @@
 | _Version_ | _Date_ | _Author_ | _Comment_ |
 | --- | --- | --- | --- |
 | 0.1 | 09.05.2023 | Samara Dominik | Created, set up basic structure |
+| 0.2 | 09.05.2023 | Marcel Hintze  | Add Implementation |
 
 
 # Table of contents
@@ -38,4 +39,6 @@ The assets are stored in a JSON including the asset-data and submodels.
     "...More Submodles"
 }
 ```
+Every asset in the JSON is mapped to a button. These buttons are listed one below the other on the website.
+Every submodel of one asset is mapped to a button with the submodels name on it. Theses buttons are on the detail view of the associated asset.
 # 7 Module Tests
