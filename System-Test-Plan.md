@@ -137,12 +137,10 @@ Furthermore, for the tests concerning the asset exploration, the Server-URL and 
 | **Dataset** | **URL** | **Expected Result** |
 | **1** | [https://ccae4836-001e-48c2-a4f9-235554f9400b.ma.bw-cloud-instance.org/](https://ccae4836-001e-48c2-a4f9-235554f9400b.ma.bw-cloud-instance.org/) | [REGISTRY,<br>Norgren\_B84G\_4GK\_AP3\_RME,<br>Norgren\_ISOLine\_PRA\_802032\_M\_100,<br>ARGO-HYTOS Filter Element EXAPOR MAX3,<br>ARGO\_HYTOS\_Return\_Filter\_ES075,<br>Parker\_D1FPE50MB9NB0\_ISDE8HU,<br>Parker\_HMI-2203250342054\_HGDK8HU,<br>Parker\_PV046R2L1T1NMMC\_JU64L8HZ,<br>AAS\_Type\_CD55B20\_50,<br>AAS\_Type\_JSY205220,<br>AAS\_Demo\_4WRPEH6,<br>AAS\_Demo\_CytroPac,<br>AAS\_R412026837,<br>AAS\_R481712899,<br>AAS\_Type\_SPAU-P10R-T-G18M-L-PNLK-PNVBA-M8D,<br>AAS\_Type\_VUVS-L25-M52-AD-G14-F8-1C1,<br>AAS\_Type\_DSBC-63-125-PPVA-N3,<br>ExampleMotor] |
 
-| **Test data:** | TD-003 |
-| --- | --- |
-| **URL** | [https://ccae4836-001e-48c2-a4f9-235554f9400b.ma.bw-cloud-instance.org/](https://ccae4836-001e-48c2-a4f9-235554f9400b.ma.bw-cloud-instance.org/) |
-
+| **Test data:** | TD-003 |||
+| --- | -------- |---|---|
+| **URL** | [https://ccae4836-001e-48c2-a4f9-235554f9400b.ma.bw-cloud-instance.org/](https://ccae4836-001e-48c2-a4f9-235554f9400b.ma.bw-cloud-instance.org/) |||
 | **Dataset** | **Equivalence class** | **Search strings** | **Expected Result** |
-| --- | --- | --- | --- 
 | **1** | String at beginning of asset | "aas" | [AAS\_Type\_CD55B20\_50,<br>AAS\_Type\_JSY205220,<br>AAS\_Demo\_4WRPEH6,<br>AAS\_Demo\_CytroPac,<br>AAS\_R412026837,<br>AAS\_R481712899,<br>AAS\_Type\_SPAU-P10R-T-G18M-L-PNLK-PNVBA-M8D,<br>AAS\_Type\_VUVS-L25-M52-AD-G14-F8-1C1,<br>AAS\_Type\_DSBC-63-125-PPVA-N3] |
 | **2** | Substring in the middle of asset | "filter" | [ARGO-HYTOS Filter Element EXAPOR MAX3,<br>ARGO\_HYTOS\_Return\_Filter\_ES075] |
 | **3** | Numbers | "7" | [ARGO\_HYTOS\_Return\_Filter\_ES075,<br>AAS\_R412026837,<br>AAS\_R481712899]|
@@ -160,125 +158,122 @@ Testcases and test suites will be named after the following structure:
 **Test suite** = TS- **TSFUNC**  
 **Test case** = TC- **TSFUNC** - **TCFUNC** - **SEQNR**  
 **TSFUNC** = Abbreviation for the related test suite  
- TCFUNC = Abbreviation for the related requirement  
+**TCFUNC** = Abbreviation for the related requirement  
 **SEQNR** = sequential numbering of testcase within test suite (001)  
 
 ## 6.2 Test suite \<TS-SERVER\>
 
 ### 6.2.1 Test case \<TC-SERVER-IMPORT-001\>
 
-| **Test**** case** |
-| --- |
+| **Testcase** ||
+| --- | --- |
 | **ID:** | TC-SERVER-IMPORT-001 |
 | **Name:** | Import server by URL |
 | **Req.-ID:** | LF10, LF20, LF30, LF40 |
 | **Description:** | The test case verifies the correct functionality of the import of an AAS-server by its URL. It verifies the display of an error message in case the given URL is incorrect.The test case uses the test data from table TD-001.The test set up consists of a computer, with an active internet connection and a working browser. |
-| **Test steps** |
+
+| **Test steps** |||
+| --- | --- | --- |
 | **Step** | **Action** | **Expected Result** |
 | **1** | Click on the button "Server Menu" in the upper right corner | Dropdown server menu opens, providing an input field for a server URL as well as some predefined AAS-server URLs |
 | **2** | Click on one of the predefined Server URLs | The selected URL is displayed as the current server and its assets are loaded on the left side of the screen (names and preview images) |
 | **3** | Click into the text input field for the Server URL and type in the URLs specified in TD-001 | URLs that are marked with as "PASS" are loaded as the current server and their assets are loaded on the left side of the screen. URLs that are marked as "FAIL" produce an error message. |
-|
- |
 
 ### 6.2.2 Test case \<TC-SERVER-SWITCH-002\>
 
-| **Test**** case** |
-| --- |
+| **Testcase** ||
+| --- | --- |
 | **ID:** | TC-SERVER-SWITCH-002 |
 | **Name:** | Switch out servers |
 | **Req.-ID:** | LF10, LF30 |
 | **Description:** | The test case verifies the correct functionality of switching out a currently used server with another one. It verifies the display of an error message in case the given URL is incorrect.The test case uses the predefined server-URLs that are already provided within the application itself as test data.The test set up consists of a computer, with an active internet connection and a working browser. |
-| **Test steps** |
+
+| **Test steps** |||
+| --- | --- | --- |
 | **Step** | **Action** | **Expected Result** |
 | **1** | Click on the button "Server Menu" in the upper right corner | Dropdown server menu opens, providing an input field for a server URL as well as some predefined AAS-server URLs |
 | **2** | Click on one of the predefined Server-URLs | The selected URL is displayed as the current server and its assets are loaded on the left side of the screen (names and preview images) |
-| **3** | Click on a different predefined Server-URL | The current server information in the top right corner switches to the newly selected server.
- The assets of the old server disappear from the left side of the window and only the assets of the new URL are displayed. |
-|
- |
+| **3** | Click on a different predefined Server-URL | The current server information in the top right corner switches to the newly selected server. The assets of the old server disappear from the left side of the window and only the assets of the new URL are displayed. |
 
 ### 6.2.3 Test case \<TC-SERVER-LOAD-003\>
 
-| **Test**** case** |
-| --- |
+| **Testcase** ||
+| --- | --- |
 | **ID:** | TC-SERVER-LOAD-003 |
 | **Name:** | Display all assets of server |
 | **Req.-ID:** | LF10, LF30 |
 | **Description:** | The test case verifies the correct functionality of displaying all assets which are contained in the currently used server. The test case uses the server-URL specified in TD-002The test set up consists of a computer, with an active internet connection and a working browser. |
-| **Test steps** |
+
+| **Test steps** |||
+| --- | --- | --- |
 | **Step** | **Action** | **Expected Result** |
 | **1** | Click on the button "Server Menu" in the upper right corner | Dropdown server menu opens, providing an input field for a server URL as well as some predefined AAS-server URLs |
 | **2** | Click on the text input field for the server URL and type in the server-URL specified in TD-002. Then click on the "Add Server" button | The selected URL is displayed as the current server and its assets are loaded on the left side of the screen. (names and preview images) The exact same assets that are specified as expected results in TD-002 are displayed. |
-|
- |
 
 ## 6.3 Test suite \<TS-ASSET\>
 
 ### 6.3.1 Test case \<TC-ASSET-BROWSE-001\>
 
-| **Test**** case** |
-| --- |
+| **Testcase** ||
+| --- | --- |
 | **ID:** | TC-ASSET-BROWSE-001 |
 | **Name:** | Browse through different assets |
 | **Req.-ID:** | LF40, LF50 |
 | **Description:** | The test case verifies the correct functionality of selecting one of the displayed assets to see more information about it.The test set up consists of a computer, with an active internet connection and a working browser. Additionally, the application must already have a working connection to an AAS-Server, meaning that its different assets are already loaded on to the left side of the screen. |
-| **Test steps** |
+
+| **Test steps** |||
+| --- | --- | --- |
 | **Step** | **Action** | **Expected Result** |
 | **1** | Move cursor to the left side of the screen onto the asset view and start scrolling up and down | The asset view scrolls up and down and reveals all assets that are available. |
 | **2** | Click on one of the assets | The space on the right side fills up with a more detailed view of the selected asset, providing an image (if available), its name, as well as information about all the sub models, which can be expanded and collapsed. |
 | **3** | Click on a different asset | The information about the old asset is replaced by the detailed view about the new asset. All information is replaced. |
-|
- |
 
 ### 6.3.2 Test case \<TC-ASSET-SEARCH-002\>
 
-| **Test**** case** |
-| --- |
+| **Testcase** ||
+| --- | --- |
 | **ID:** | TC-ASSET-SEARCH-002 |
 | **Name:** | Search for asset by name |
 | **Req.-ID:** | LF80, LF30 |
 | **Description:** | The test case verifies the correct functionality of searching for specific assets by their name or by a substring of their name.For testing, the inputs and expected results from the TD-003 table are used. As not all possible search inputs can be tested, those are categorized by several equivalence classes that are supposed to cover and represent all major groups of input possibilities.The test set up consists of a computer, with an active internet connection and a working browser. Additionally, the application must already have a working connection to an AAS-Server, meaning that its different assets are already loaded on to the left side of the screen. In this case the server URL provided in TD-003 must be used to verify all the results. |
-| **Test steps** |
+
+| **Test steps** |||
+| --- | --- | --- |
 | **Step** | **Action** | **Expected Result** |
 | **1** | Click on the search text input field within the filter bar above the assets and start typing in a name. | Below the search field an autocomplete field appears with all assets that start with the same characters as the input. |
 | **2** | Select one of the autocomplete suggestions | All assets except the chosen one disappear. |
 | **3** | Click on the cross next to the search input field | The search field is empty and all assets are displayed again. |
 | **4** | Click on the search text input field again | / |
 | **5** | Type in the different search strings that are provided in TD-003 and click on the search icon | The assets that are specified in the expected results section of TD-003 for each input string are displayed. In case of an error, next to the search field, a error message appears. |
-|
- |
 
 ### 6.3.3 Test case \<TC-ASSET-FILTER-003\>
 
-| **Test**** case** |
-| --- |
+| **Testcase** ||
+| --- | --- |
 | **ID:** | TC-ASSET-FILTER-003 |
 | **Name:** | Filter for asset by manufacturer name |
 | **Req.-ID:** | LF70 |
 | **Description:** | The test case verifies the correct functionality of filtering for specific assets by the name of their manufacturer.The test set up consists of a computer, with an active internet connection and a working browser. Additionally, the application must already have a working connection to an AAS-Server, meaning that its different assets are already loaded on to the left side of the screen. |
-| **Test steps** |
+
+| **Test steps** |||
+| --- | --- | --- |
 | **Step** | **Action** | **Expected Result** |
 | **1** | Click on the manufacturer button within the filter bar above the assets | A drop-down menu appears with all the manufacturers that can be found in the assets of the connected server. |
 | **2** | Select one of the drop-down options | All assets are displayed that are from the selected manufacturer. |
 | **3** | Click on the cross next to the search input field | All assets are displayed again. |
-|
- |
 
 ### 6.3.4 Test case \<TC-ASSET-SORT-004\>
 
-| **Test**** case** |
-| --- |
+| **Testcase** ||
+| --- | --- |
 | **ID:** | TC-ASSET-SORT-004 |
 | **Name:** | Sort assets by their manufacturing year |
 | **Req.-ID:** | LF60 |
 | **Description:** | The test case verifies the correct functionality of sorting the assets by the year of their manufacturing.The test set up consists of a computer, with an active internet connection and a working browser. Additionally, the application must already have a working connection to an AAS-Server, meaning that its different assets are already loaded on to the left side of the screen. |
-| **Test steps** |
+
+| **Test steps** |||
+| --- | --- | --- |
 | **Step** | **Action** | **Expected Result** |
 | **1** | Click on the "Year" - button within the filter bar above the assets | A drop-down menu appears with the options "oldest first" and "newest first" |
 | **2** | Select the option "oldest first" | All assets are sorted from oldest to newest asset |
 | **3** | Select the option "newest first" | All assets are sorted from newest to oldest now |
-|
- |
-
-AAS-Webclient | TINF21C | Team 1 | 27/04/2023
