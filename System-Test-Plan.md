@@ -1,4 +1,4 @@
-### Changelog
+# Changelog
 
 | _Version_ | _Date_ | _Author_ | _Comment_ |
 | --- | --- | --- | --- |
