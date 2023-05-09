@@ -1,8 +1,8 @@
 # **System Test Plan**
 
-TINF21C, Software Engineering I**
+TINF21C, Software Engineering I  
+Practical project 2022/23
 
-Practical project 2022/23**
 
 _Project_
 
@@ -10,22 +10,16 @@ AAS-Webclient
 
 _Customer_
 
-Markus Rentschler, Christian Holder
-
+Markus Rentschler, Christian Holder  
 Rotebühlplatz 41, 70178 Stuttgart
 
 _Supplier_
 
-Project Leader: Samara Dominik (inf21001@lehre.dhbw-stuttgart.de)
-
-Product Manager: Martin Rittmann (inf21157@lehre.dhbw-stuttgart.de)
-
-System Architect: Marcel Hintze (inf21056@lehre.dhbw-stuttgart.de)
-
-Test-Manager: Anja Niedermeier (inf21097@lehre.dhbw-stuttgart.de)
-
-Developer: Severin Helms (inf21047@lehre.dhbw-stuttgart.de)
-
+Project Leader: Samara Dominik (inf21001@lehre.dhbw-stuttgart.de)  
+Product Manager: Martin Rittmann (inf21157@lehre.dhbw-stuttgart.de)  
+System Architect: Marcel Hintze (inf21056@lehre.dhbw-stuttgart.de)  
+Test-Manager: Anja Niedermeier (inf21097@lehre.dhbw-stuttgart.de)  
+Developer: Severin Helms (inf21047@lehre.dhbw-stuttgart.de)  
 Technical Documentation: Tom Engelmann (inf21010@lehre.dhbw-stuttgart.de)
 
 _Changelog_
@@ -37,65 +31,7 @@ _Changelog_
 | 1.0 | 03.05.2023 | Anja Niedermeier | Add test cases and finalize document |
 | 1.1 | 09.05.2023 | Anja Niedermeier | Renumbering and final adjustments |
 
-# Content
-
-**[1](#_Toc134035607) Introduction 3**
-
-[1.1Scope 3](#_Toc134035608)
-
-[1.2Definitions 3](#_Toc134035609)
-
-[1.3Product names and attributes 3](#_Toc134035610)
-
-**[2](#_Toc134035611)****Features 3**
-
-**[3](#_Toc134035612)****Overall strategy and approach 4**
-
-[3.1Testing strategy 4](#_Toc134035613)
-
-[3.2System testing entrance criteria 4](#_Toc134035614)
-
-[3.3Test Preparation 4](#_Toc134035615)
-
-[3.4Testing Types 4](#_Toc134035616)
-
-_[3.4.1](#_Toc134035617)__Usability Testing 4_
-
-_[3.4.2](#_Toc134035618)__Functional Testing 4_
-
-[3.5Suspension Criteria and Resumption Requirements 4](#_Toc134035619)
-
-_[3.5.1](#_Toc134035620)__Suspension Criteria 5_
-
-_[3.5.2](#_Toc134035621)__Resumption Requirements 5_
-
-**[4](#_Toc134035622)****Test Equipment 5**
-
-**[5](#_Toc134035623)****Test data 5**
-
-**[6](#_Toc134035624)****Test specifications 6**
-
-[6.1Naming conventions 6](#_Toc134035625)
-
-[6.2Test suite \<TS-SERVER\> 7](#_Toc134035626)
-
-_[6.2.1](#_Toc134035627)__Test case \<TC-SERVER-IMPORT-001\> 7_
-
-_[6.2.2](#_Toc134035628)__Test case \<TC-SERVER-SWITCH-002\> 7_
-
-_[6.2.3](#_Toc134035629)__Test case \<TC-SERVER-LOAD-003\> 8_
-
-[6.3Test suite \<TS-ASSET\> 8](#_Toc134035630)
-
-_[6.3.1](#_Toc134035631)__Test case \<TC-ASSET-BROWSE-001\> 8_
-
-_[6.3.2](#_Toc134035632)__Test case \<TC-ASSET-SEARCH-002\> 9_
-
-_[6.3.3](#_Toc134035633)__Test case \<TC-ASSET-FILTER-003\> 9_
-
-_[6.3.4](#_Toc134035634)__Test case \<TC-ASSET-SORT-004\> 10_
-
-# 1 # Introduction
+# 1 Introduction
 
 This document specifies the testing approach and procedures for the software application "TINF21C\_Team1\_AAS-Server-Webclient". Its purpose is to verify the functionality and reliability of the project before it is finalized.
 
@@ -103,17 +39,17 @@ The AAS-Webclient is a web-based tool that allows users to add AAS-Servers and t
 
 This test plan provides an overview of the system test, including the features that are to be tested, the testing strategy and approach, the required testing equipment and the different test suites and test cases
 
-## 1.1Scope
+## 1.1 Scope
 
 This STP will verify whether the mentioned software performs well on all the requirements and functionalities that have been described by the SRS (System Requirement Specification).
 
-## 1.2Definitions
+## 1.2 Definitions
 
-**STP** System Test Plan
-**TS** Test Suite
-**TC** Test Case
+**STP** System Test Plan  
+**TS** Test Suite  
+**TC** Test Case  
 
-## 1.3Product names and attributes
+## 1.3 Product names and attributes
 
 The following test object will be examined:
 
@@ -121,32 +57,32 @@ The following test object will be examined:
 | --- | --- | --- | --- |
 | 1 | Build v0.9 (commit 9a21d27) | AAS-Webclient | User friendly web-tool for displaying AAS-Servers and its contents while providing filter and search functionalities |
 
-# 2Features
+# 2 Features
 
 The following requirements must be verified through the testing process. The table below shows the mapping between the requirements from the SRS and the according Test suites or Test cases.
 
 | Requirement ID | Functionality | Priority | Test suite ID |
 | --- | --- | --- | --- |
-| LF10: Import Server | Import a server by its URL and display its content | A | TC-SERVER-IMPORT-001,TC-SERVER-SWITCH-002,TC-SERVER-LOAD-003 |
+| LF10: Import Server | Import a server by its URL and display its content | A | TC-SERVER-IMPORT-001, TC-SERVER-SWITCH-002, TC-SERVER-LOAD-003 |
 | LF20: Server Validation | Detect false server-URLs and throw errors | A | TC-SERVER-IMPORT-001 |
-| LF30: Error Handling | Handle and report errors like no entries found, unexpected errors, etc. | B | TC-SERVER-IMPORT-001,TC-SERVER-SWITCH-002,TC-SERVER-LOAD-003,TC-ASSET-SEARCH-002 |
-| LF40: Display content in a clear way | Display all contents in a clear and readable way | A | TC-ASSET-BROWSE-001,TC-SERVER-IMPORT |
+| LF30: Error Handling | Handle and report errors like no entries found, unexpected errors, etc. | B | TC-SERVER-IMPORT-001, TC-SERVER-SWITCH-002, TC-SERVER-LOAD-003, TC-ASSET-SEARCH-002 |
+| LF40: Display content in a clear way | Display all contents in a clear and readable way | A | TC-ASSET-BROWSE-001, TC-SERVER-IMPORT |
 | LF50: Display digital twin | Display more detailed information about individual assets/digital twins | A | TC-ASSET-BROWSE-001 |
 | LF60: Sort by year | Sort the displayed assets by manufacturer year | A | TC-ASSET-SORT-004 |
 | LF70: Filter for manufacturer | Filter the displayed assets by manufacturer | A | TC-ASSET-FILTER-003 |
 | LF80: Search for digital twin | Search for asset/digital twin by name | A | TC-ASSET-SEARCH-002 |
 
-# 3Overall strategy and approach
+# 3 Overall strategy and approach
 
-## 3.1Testing strategy
+## 3.1 Testing strategy
 
 The test cases will be based on the requirements specified in the SRS. For more information about those, refer to chapter 2: Features. Each requirement must be covered by at least one test case. Where it makes sense, equivalence classes will be used to improve the efficiency and coverage of the conducted tests. The limits of possible inputs will also be tested.
 
-## 3.2System testing entrance criteria
+## 3.2 System testing entrance criteria
 
 In order to start system testing, the software has to be signed off as ready by the development team.
 
-## 3.3Test Preparation
+## 3.3 Test Preparation
 
 Two main application cases can be identified: server management, and asset exploration.
 
@@ -154,41 +90,41 @@ Server management is about being able to add AAS-Servers to the application whic
 
 Asset exploration involves all steps that involve browsing through the assets that appear as soon as the server has connected successfully. The user should then be able to scroll through the list of assets and see their names as well as a preview image. If needed, the user should also be able to search for assets by their name, filter for specific manufacturers and sort the assets by year. The user should be able to select a certain asset by clicking on it and then see a detailed view with all information that is available about it. This should also include all the sub-models.
 
-## 3.4Testing Types
+## 3.4 Testing Types
 
-### 3.4.1Usability Testing
+### 3.4.1 Usability Testing
 
 User interface, cosmetic presentation and content will be tested for accuracy and general usability. The goal of usability testing is to ensure consistent and appropriate access and navigation to the different functionalities of the application.
 
-### 3.4.2Functional Testing
+### 3.4.2 Functional Testing
 
 The goal of functional testing is to ensure that all requirements and functions that were specified in the SRS are working accordingly to the expectations. This refers to functional requirements, business goals or conditions as well as other requests that were coming into scope throughout the course of this project (like resolutions of issues, change requests or feedback)
 
-## 3.5Suspension Criteria and Resumption Requirements
+## 3.5 Suspension Criteria and Resumption Requirements
 
 This section will specify the criteria that will be used to suspend all or a portion of the testing activities on the items associated with this test plan.
 
-### 3.5.1Suspension Criteria
+### 3.5.1 Suspension Criteria
 
 Testing will be suspended if an incident is found that does not allow further testing of the application. If testing is stopped and changes are made to the frontend or backend, they will be paused until the test manager decides that the resumption requirements are met
 
-### 3.5.2Resumption Requirements
+### 3.5.2 Resumption Requirements
 
 Resumption of testing will be possible when the functionality that caused the suspension of testing has been fixed and retested successfully. In this case the whole system test plan is re-executed to ensure that the bug-fixing did not cause any other problems.
 
-# 4Test Equipment
+# 4 Test Equipment
 
 The following prerequisites are required for testing:
 
 - A computer with a browser supporting the HTML5 standards
 - A working internet connection
 
-# 5Test data
+# 5 Test data
 
 All the data for the application is provided by AAS-Servers through REST- calls. This will be also the fact for the test conduction. The only input that is to be made by the user is therefore a valid AAS-Server URL. The following table TD-001 will provide some valid and invalid URLs that will be used for testing.
 
-| **Test data:** | TD-001 |
-| --- | --- |
+| **Test data:** | TD-001 ||
+| --- | --- |---|
 | **Dataset** | **URL** | **Expected Result** |
 | **1** | [https://ccae4836-001e-48c2-a4f9-235554f9400b.ma.bw-cloud-instance.org/](https://ccae4836-001e-48c2-a4f9-235554f9400b.ma.bw-cloud-instance.org/) | PASS |
 | **2** | [http://aas.murrelektronik.com:4001/aas/](http://aas.murrelektronik.com:4001/aas/) | PASS |
@@ -196,41 +132,40 @@ All the data for the application is provided by AAS-Servers through REST- calls.
 
 Furthermore, for the tests concerning the asset exploration, the Server-URL and results that can be seen in TD-002 and TD-003 are used.
 
-| **Test data:** | TD-002 |
-| --- | --- |
-| **Dataset** | **URL** | **Expected Result** |
-| **1** | [https://ccae4836-001e-48c2-a4f9-235554f9400b.ma.bw-cloud-instance.org/](https://ccae4836-001e-48c2-a4f9-235554f9400b.ma.bw-cloud-instance.org/) | [REGISTRY,Norgren\_B84G\_4GK\_AP3\_RME,Norgren\_ISOLine\_PRA\_802032\_M\_100,ARGO-HYTOS Filter Element EXAPOR MAX3,ARGO\_HYTOS\_Return\_Filter\_ES075,Parker\_D1FPE50MB9NB0\_ISDE8HU,Parker\_HMI-2203250342054\_HGDK8HU,Parker\_PV046R2L1T1NMMC\_JU64L8HZ,AAS\_Type\_CD55B20\_50,AAS\_Type\_JSY205220,AAS\_Demo\_4WRPEH6,AAS\_Demo\_CytroPac,AAS\_R412026837,AAS\_R481712899,AAS\_Type\_SPAU-P10R-T-G18M-L-PNLK-PNVBA-M8D,AAS\_Type\_VUVS-L25-M52-AD-G14-F8-1C1,AAS\_Type\_DSBC-63-125-PPVA-N3,ExampleMotor] |
-
-| **Test data:** |
- | TD-003 |
+| **Test data:** | TD-002 ||
 | --- | --- | --- |
-| **URL** |
- | [https://ccae4836-001e-48c2-a4f9-235554f9400b.ma.bw-cloud-instance.org/](https://ccae4836-001e-48c2-a4f9-235554f9400b.ma.bw-cloud-instance.org/) |
+| **Dataset** | **URL** | **Expected Result** |
+| **1** | [https://ccae4836-001e-48c2-a4f9-235554f9400b.ma.bw-cloud-instance.org/](https://ccae4836-001e-48c2-a4f9-235554f9400b.ma.bw-cloud-instance.org/) | [REGISTRY,<br>Norgren\_B84G\_4GK\_AP3\_RME,<br>Norgren\_ISOLine\_PRA\_802032\_M\_100,<br>ARGO-HYTOS Filter Element EXAPOR MAX3,<br>ARGO\_HYTOS\_Return\_Filter\_ES075,<br>Parker\_D1FPE50MB9NB0\_ISDE8HU,<br>Parker\_HMI-2203250342054\_HGDK8HU,<br>Parker\_PV046R2L1T1NMMC\_JU64L8HZ,<br>AAS\_Type\_CD55B20\_50,<br>AAS\_Type\_JSY205220,<br>AAS\_Demo\_4WRPEH6,<br>AAS\_Demo\_CytroPac,<br>AAS\_R412026837,<br>AAS\_R481712899,<br>AAS\_Type\_SPAU-P10R-T-G18M-L-PNLK-PNVBA-M8D,<br>AAS\_Type\_VUVS-L25-M52-AD-G14-F8-1C1,<br>AAS\_Type\_DSBC-63-125-PPVA-N3,<br>ExampleMotor] |
+
+| **Test data:** | TD-003 |
+| --- | --- |
+| **URL** | [https://ccae4836-001e-48c2-a4f9-235554f9400b.ma.bw-cloud-instance.org/](https://ccae4836-001e-48c2-a4f9-235554f9400b.ma.bw-cloud-instance.org/) |
+
 | **Dataset** | **Equivalence class** | **Search strings** | **Expected Result** |
-| **1** | String at beginning of asset | "aas" | [AAS\_Type\_CD55B20\_50,AAS\_Type\_JSY205220,AAS\_Demo\_4WRPEH6,AAS\_Demo\_CytroPac,AAS\_R412026837,AAS\_R481712899,AAS\_Type\_SPAU-P10R-T-G18M-L-PNLK-PNVBA-M8D,AAS\_Type\_VUVS-L25-M52-AD-G14-F8-1C1,AAS\_Type\_DSBC-63-125-PPVA-N3] |
-| **2** | Substring in the middle of asset | "filter" | [ARGO-HYTOS Filter Element EXAPOR MAX3,ARGO\_HYTOS\_Return\_Filter\_ES075] |
-| **3** | Numbers | "7" | [ARGO\_HYTOS\_Return\_Filter\_ES075,
- AAS\_R412026837,AAS\_R481712899] |
-| **4** | Special Characters | "-" | [ARGO-HYTOS Filter Element EXAPOR MAX3,Parker\_HMI-2203250342054\_HGDK8HU,AAS\_Type\_SPAU-P10R-T-G18M-L-PNLK-PNVBA-M8D,AAS\_Type\_VUVS-L25-M52-AD-G14-F8-1C1,AAS\_Type\_DSBC-63-125-PPVA-N3] |
+| --- | --- | --- | --- 
+| **1** | String at beginning of asset | "aas" | [AAS\_Type\_CD55B20\_50,<br>AAS\_Type\_JSY205220,<br>AAS\_Demo\_4WRPEH6,<br>AAS\_Demo\_CytroPac,<br>AAS\_R412026837,<br>AAS\_R481712899,<br>AAS\_Type\_SPAU-P10R-T-G18M-L-PNLK-PNVBA-M8D,<br>AAS\_Type\_VUVS-L25-M52-AD-G14-F8-1C1,<br>AAS\_Type\_DSBC-63-125-PPVA-N3] |
+| **2** | Substring in the middle of asset | "filter" | [ARGO-HYTOS Filter Element EXAPOR MAX3,<br>ARGO\_HYTOS\_Return\_Filter\_ES075] |
+| **3** | Numbers | "7" | [ARGO\_HYTOS\_Return\_Filter\_ES075,<br>AAS\_R412026837,<br>AAS\_R481712899]|
+| **4** | Special Characters | "-" | [ARGO-HYTOS Filter Element EXAPOR MAX3,<br>Parker\_HMI-2203250342054\_HGDK8HU,<br>AAS\_Type\_SPAU-P10R-T-G18M-L-PNLK-PNVBA-M8D,<br>AAS\_Type\_VUVS-L25-M52-AD-G14-F8-1C1,<br>AAS\_Type\_DSBC-63-125-PPVA-N3] |
 | **5** | Exact name of asset | "ARGO-HYTOS Filter Element EXAPOR MAX3" | [ARGO-HYTOS Filter Element EXAPOR MAX3] |
 | **6** | Search string with no results | "abcd" | [] + Error warning |
 | **7** | Empty string | "" | \*All assets\* (compare TD-002, dataset 1, expected result) |
 
 # 6 Test specifications
 
-## 6.1Naming conventions
+## 6.1 Naming conventions
 
 Testcases and test suites will be named after the following structure:
 
-**Test suite** = TS- **TSFUNC**
-**Test case** = TC- **TSFUNC** - **TCFUNC** - **SEQNR**
-**TSFUNC** = Abbreviation for the related test suite
- TCFUNC = Abbreviation for the related requirement
-**SEQNR** = sequential numbering of testcase within test suite (001)
+**Test suite** = TS- **TSFUNC**  
+**Test case** = TC- **TSFUNC** - **TCFUNC** - **SEQNR**  
+**TSFUNC** = Abbreviation for the related test suite  
+ TCFUNC = Abbreviation for the related requirement  
+**SEQNR** = sequential numbering of testcase within test suite (001)  
 
-## 6.2Test suite \<TS-SERVER\>
+## 6.2 Test suite \<TS-SERVER\>
 
-### 6.2.1Test case \<TC-SERVER-IMPORT-001\>
+### 6.2.1 Test case \<TC-SERVER-IMPORT-001\>
 
 | **Test**** case** |
 | --- |
@@ -246,7 +181,7 @@ Testcases and test suites will be named after the following structure:
 |
  |
 
-### 6.2.2Test case \<TC-SERVER-SWITCH-002\>
+### 6.2.2 Test case \<TC-SERVER-SWITCH-002\>
 
 | **Test**** case** |
 | --- |
@@ -263,7 +198,7 @@ Testcases and test suites will be named after the following structure:
 |
  |
 
-### 6.2.3Test case \<TC-SERVER-LOAD-003\>
+### 6.2.3 Test case \<TC-SERVER-LOAD-003\>
 
 | **Test**** case** |
 | --- |
@@ -278,9 +213,9 @@ Testcases and test suites will be named after the following structure:
 |
  |
 
-## 6.3Test suite \<TS-ASSET\>
+## 6.3 Test suite \<TS-ASSET\>
 
-### 6.3.1Test case \<TC-ASSET-BROWSE-001\>
+### 6.3.1 Test case \<TC-ASSET-BROWSE-001\>
 
 | **Test**** case** |
 | --- |
@@ -296,7 +231,7 @@ Testcases and test suites will be named after the following structure:
 |
  |
 
-### 6.3.2Test case \<TC-ASSET-SEARCH-002\>
+### 6.3.2 Test case \<TC-ASSET-SEARCH-002\>
 
 | **Test**** case** |
 | --- |
@@ -314,7 +249,7 @@ Testcases and test suites will be named after the following structure:
 |
  |
 
-### 6.3.3Test case \<TC-ASSET-FILTER-003\>
+### 6.3.3 Test case \<TC-ASSET-FILTER-003\>
 
 | **Test**** case** |
 | --- |
@@ -330,7 +265,7 @@ Testcases and test suites will be named after the following structure:
 |
  |
 
-### 6.3.4Test case \<TC-ASSET-SORT-004\>
+### 6.3.4 Test case \<TC-ASSET-SORT-004\>
 
 | **Test**** case** |
 | --- |
@@ -345,7 +280,5 @@ Testcases and test suites will be named after the following structure:
 | **3** | Select the option "newest first" | All assets are sorted from newest to oldest now |
 |
  |
-
-11 ![](RackMultipart20230509-1-c4lk6d_html_255310a2c7e9dfbc.png)
 
 AAS-Webclient | TINF21C | Team 1 | 27/04/2023
