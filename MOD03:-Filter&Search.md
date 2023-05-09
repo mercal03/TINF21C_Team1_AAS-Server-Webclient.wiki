@@ -33,6 +33,7 @@ The system shall be able to handle errors (no entries found, unexpected errors, 
 ### /LF40/ Display content in a clear way
 The entries including the digital twins are shown in a clear and readable way as a list one entry under the other.
 ### /LF50/ Display digital twin
+The user should be able to see more information about the digital twin.
 ### /LF60/ Sort by year
 The user should be able to sort the displayed assets by manufacturer year.
 ### /LF70/ Filter for manufacturer
