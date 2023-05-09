@@ -45,4 +45,5 @@ The user can search for digital twins by entering the name of the asset.
 # 4 Analysis
 # 5 Design
 # 6 Implementation
+All functions are implemented with java script. T.b.d. 
 # 7 Module Tests
