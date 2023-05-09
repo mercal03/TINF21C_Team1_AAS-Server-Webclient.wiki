@@ -26,6 +26,19 @@ Once the user has entered the site and loaded a server, there is the possibility
 ## 3.2 Requirements
 ### /LF10/ Import Server
 The webpage should be able to import a server by its URL and display its content.
+### /LF20/ Server validation
+The system shall be able to detect false server-URLs when adding a new server and throw an error to the user.
+### /LF30/ Error handling
+The system shall be able to handle errors (no entries found, unexpected errors, false server-URL, …) and throw an error to the user.
+### /LF40/ Display content in a clear way
+The entries including the digital twins are shown in a clear and readable way as a list one entry under the other.
+### /LF50/ Display digital twin
+### /LF60/ Sort by year
+The user should be able to sort the displayed assets by manufacturer year.
+### /LF70/ Filter for manufacturer
+The user should be able to filter the assets by manufacturer.
+### /LF80/ Search for digital twin
+The user can search for digital twins by entering the name of the asset.
 
 ## 3.3 Module Context
 # 4 Analysis
