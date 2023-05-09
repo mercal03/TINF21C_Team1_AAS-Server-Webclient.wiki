@@ -26,4 +26,10 @@
 # 4 Analysis
 # 5 Design
 # 6 Implementation
+The JavaScript fetch API is used to do the requests to the AASX server when the user adds a server address. All the available assets that a server provides are requestsed from `<serverAddress>/shells`. This endpoint returns a list of strings like the following:
+```json
+{
+}
+```
+A further request is then sent to the server for each submodel of an asset. These submodels are requestsd from `<serverAddress>/shells...`. This request returns all data to the requested submodel. A JSON of every asset and every submodel is locally stored in the browser after all requests are finished.
 # 7 Module Tests
