@@ -29,6 +29,15 @@
 The JavaScript fetch API is used to do the requests to the AASX server when the user adds a server address. All the available assets that a server provides are requestsed from `<serverAddress>/shells`. This endpoint returns a list of strings like the following:
 ```json
 {
+   "idShort":"Norgren_ISOLine_PRA_802032_M_100",
+   "id":"https://www.norgren.com/ids/aas/4DEF2ED8",
+   "idEncoded":"aHR0cHM6Ly93d3cubm9yZ3Jlbi5jb20vaWRzL2Fhcy80REVGMkVEOA==",
+   "apiVersion":3,
+   "submodels":
+   [
+      "www.example.com/ids/sm/7402_0231_5022_9880",
+      "submodelIDs"
+   ]
 }
 ```
 A further request is then sent to the server for each submodel of an asset. These submodels are requestsd from `<serverAddress>/shells/assetID/submodels/submodelID/submodel`. This request returns all data to the requested submodel. A JSON of every asset and every submodel is locally stored in the browser after all requests are finished.
