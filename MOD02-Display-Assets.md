@@ -33,8 +33,9 @@ The assets are stored in a JSON including the asset-data and submodels.
     "id": "https://www.norgren.com/ids/aas/4DEF2ED7",
     "idEncoded": "aHR0cHM6Ly93d3cubm9yZ3Jlbi5jb20vaWRzL2Fhcy80REVGMkVENw==",
     "apiVersion": 3,
-    "Nameplate": {Data},
-    "ArticleInformation": {Data},
-    More Submodels
-}```
+    "Nameplate": {"Data"},
+    "ArticleInformation": {"Data"},
+    "...More Submodles"
+}
+```
 # 7 Module Tests
