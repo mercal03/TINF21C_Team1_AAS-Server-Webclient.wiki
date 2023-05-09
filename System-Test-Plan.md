@@ -1,28 +1,4 @@
-# **System Test Plan**
-
-TINF21C, Software Engineering I  
-Practical project 2022/23
-
-
-_Project_
-
-AAS-Webclient
-
-_Customer_
-
-Markus Rentschler, Christian Holder  
-Rotebühlplatz 41, 70178 Stuttgart
-
-_Supplier_
-
-Project Leader: Samara Dominik (inf21001@lehre.dhbw-stuttgart.de)  
-Product Manager: Martin Rittmann (inf21157@lehre.dhbw-stuttgart.de)  
-System Architect: Marcel Hintze (inf21056@lehre.dhbw-stuttgart.de)  
-Test-Manager: Anja Niedermeier (inf21097@lehre.dhbw-stuttgart.de)  
-Developer: Severin Helms (inf21047@lehre.dhbw-stuttgart.de)  
-Technical Documentation: Tom Engelmann (inf21010@lehre.dhbw-stuttgart.de)
-
-_Changelog_
+# Changelog
 
 | _Version_ | _Date_ | _Author_ | _Comment_ |
 | --- | --- | --- | --- |
