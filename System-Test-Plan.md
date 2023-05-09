@@ -1,11 +1,18 @@
-![Shape5](RackMultipart20230509-1-c4lk6d_html_573a578499727f1e.gif) ![Shape4](RackMultipart20230509-1-c4lk6d_html_8f95fe931fa1e62c.gif) ![Shape3](RackMultipart20230509-1-c4lk6d_html_690d8c2988403f2.gif) ![Shape2](RackMultipart20230509-1-c4lk6d_html_884982306d40c389.gif) ![Shape1](RackMultipart20230509-1-c4lk6d_html_b1bc4a1a1e66101.gif)
+# **System Test Plan**
 
-| _Version_ | _Date_ | _Author_ | _Comment_ |
-| --- | --- | --- | --- |
-| 0.1 | 27.04.2023 | Anja Niedermeier | Created, set up basic structure |
-| 0.3 | 28.04.2023 | Anja Niedermeier | Add Introduction and Test Strategy |
-| 1.0 | 03.05.2023 | Anja Niedermeier | Add test cases and finalize document |
-| 1.1 | 09.05.2023 | Anja Niedermeier | Renumbering and final adjustments |
+TINF21C, Software Engineering I**
+
+Practical project 2022/23**
+
+_Project_
+
+AAS-Webclient
+
+_Customer_
+
+Markus Rentschler, Christian Holder
+
+Rotebühlplatz 41, 70178 Stuttgart
 
 _Supplier_
 
@@ -21,30 +28,18 @@ Developer: Severin Helms (inf21047@lehre.dhbw-stuttgart.de)
 
 Technical Documentation: Tom Engelmann (inf21010@lehre.dhbw-stuttgart.de)
 
-Rotebühlplatz 41, 70178 Stuttgart
+_Changelog_
 
-_Project_
-
-AAS-Webclient
-
-# **System Test Plan**
-
-TINF21C, Software Engineering I Practical project 2022/23
-
-# Business Case
-
-
-![Shape6](RackMultipart20230509-1-c4lk6d_html_27b2814b74b95547.gif)
-
-_Customer_
-
-Markus Rentschler, Christian Holder
-
-Rotebühlplatz 41, 70178 Stuttgart
+| _Version_ | _Date_ | _Author_ | _Comment_ |
+| --- | --- | --- | --- |
+| 0.1 | 27.04.2023 | Anja Niedermeier | Created, set up basic structure |
+| 0.3 | 28.04.2023 | Anja Niedermeier | Add Introduction and Test Strategy |
+| 1.0 | 03.05.2023 | Anja Niedermeier | Add test cases and finalize document |
+| 1.1 | 09.05.2023 | Anja Niedermeier | Renumbering and final adjustments |
 
 # Content
 
-**[1](#_Toc134035607)****Introduction 3**
+**[1](#_Toc134035607) Introduction 3**
 
 [1.1Scope 3](#_Toc134035608)
 
