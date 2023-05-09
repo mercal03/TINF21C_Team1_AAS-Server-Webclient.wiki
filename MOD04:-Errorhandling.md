@@ -26,4 +26,9 @@
 # 4 Analysis
 # 5 Design
 # 6 Implementation
+When the searchbar can't find a asset the following errormessage will be shown:
+
+![image](https://github.com/mercal03/TINF21C_Team1_AAS-Server-Webclient/assets/96146029/2f92736f-e67d-4efe-9df8-451ca3e2e9b7)
+
+When the user enters a text as the server address that isn't an url the webclient will throw an alert to the user. To do that the input is checked wether it has 'http' at the beginning or not.
 # 7 Module Tests
