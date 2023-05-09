@@ -1,4 +1,4 @@
-# Changelog
+### Changelog
 
 | _Version_ | _Date_ | _Author_ | _Comment_ |
 | --- | --- | --- | --- |
@@ -6,6 +6,23 @@
 | 0.3 | 28.04.2023 | Anja Niedermeier | Add Introduction and Test Strategy |
 | 1.0 | 03.05.2023 | Anja Niedermeier | Add test cases and finalize document |
 | 1.1 | 09.05.2023 | Anja Niedermeier | Renumbering and final adjustments |
+
+# Table of contents
+- [1 Introduction](#1-introduction)
+- [2 System Overview](#2-system-overview)
+  * [2.1 Software Environment](#21-software-environment)
+- [3 Quality Concept](#3-quality-concept)
+  * [3.1 Maintainability](#31-maintainability)
+  * [3.2 Usability Concept](#32-usability-concept)
+- [4 Architectural Concept](#4-architectural-concept)
+- [5 System Design](#5-system-design)
+- [6 Technical Concepts](#6-technical-concepts)
+  * [6.1 Data model](#61-data-model)
+  * [6.2 Persistence](#62-persistence)
+  * [6.3 User Interface](#63-user-interface)
+  * [6.4 Ergonomics](#64-ergonomics)
+  * [6.5 Testability](#65-testability)
+  * [6.6 Availability](#66-availability)
 
 # 1 Introduction
 
