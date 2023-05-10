@@ -12,7 +12,7 @@ To access this the full functionalities of the web-tool, you will need a basic w
 Additionally you have to install the plugin „Moesif Origin & CORS Changer“ which allows you to send cross-domain requests without receiving Cross Origin Errors.
 
 | _Software_ | _Browser_ | _Link_ |
-| --- | --- | --- | --- |
+| --- | --- | --- |
 |Moesif Origin & CORS Changer|Google Chrome|https://chrome.google.com/webstore/detail/moesif-origin-cors-change/digfbfaphojjndkpccljibejjbppifbc|
 |Moesif Origin & CORS Changer|Mozilla Firefox|https://addons.mozilla.org/de/firefox/addon/moesif-origin-cors-changer1/|
 |Allow CORS: Access-Control-Allow-Origin|Microsoft Edge|https://microsoftedge.microsoft.com/addons/detail/allow-cors-accesscontro/bhjepjpgngghppolkjdhckmnfphffdag?refid=bingshortanswers|
