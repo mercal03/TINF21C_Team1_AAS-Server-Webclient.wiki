@@ -205,3 +205,21 @@ The following test object will be examined:
 | Tester: | Tom Engelmann |  |  | |
 | Date: | 10.05.2023 |  |  | |
 | Test case result: | PASS |  |  | |
+
+### 4.2.3.	TC-Asset-Filter-003 (Filter for asset by manufacturer name)
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+| Test case |  |  |  |
+| ID: | TC-ASSET-FILTER-003 |  |  |
+| Name: | Filter for asset by manufacturer name |  |  |
+| Req.-ID: | REQ70 |  |  |
+| Description: | The test case verifies the correct functionality of filtering for specific assets by the name of their manufacturer. The test set up consists of a computer, with an active internet connection and a working browser. Additionally, the application must already have a working connection to an AAS-Server, meaning that its different assets are already loaded on to the left side of the screen. |  |  |
+| Test steps |  |  |  |
+| Step | Action | Expected result | Actual result |
+| 1 | Click on the manufacturer button within the filter bar above the assets | A drop-down menu appears with all the manufacturers that can be found in the assets of the connected server. | A drop-down menu appeared listing all manufacturers and an “All”-option |
+| 2 | Select one of the drop-down options | All assets are displayed that are from the selected manufacturer. | All assets were shown correctly from the chosen manufacturer. “All”-optionen worked as well. |
+| 3 | Click on the cross next to the search input field | All assets are displayed again. | Filter was removed successfully. |
+| Tester: | Tom Engelmann |  |  |
+| Date: | 10.05.2023 |  |  |
+| Test case result: | PASS |  |  |
