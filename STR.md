@@ -15,7 +15,9 @@
 | Dataset | URL | Expected result | Actual result |
 |  |  |  |  |
 |  |  |  |  |
-|  |  |  |  |
+| Tester: | Tom Engelmann |  |  |
+| Date: | 10.05.2023 |  |  |
+| Test case result: | PASS |  |  |
 
 # Changelog
 
@@ -112,3 +114,89 @@ The following test object will be examined:
 | 1 | https://ccae4836-001e-48c2-a4f9-235554f9400b.ma.bw-cloud-instance.org/   | PASS | PASS |
 | 2 | http://aas.murrelektronik.com:4001/aas/  | PASS | PASS |
 | 3 | https://www.dhbw-stuttgart.de/   | FAIL | FAIL |
+| Tester: | Tom Engelmann |  |  |
+| Date: | 10.05.2023 |  |  |
+| Test case result: | PASS |  |  |
+
+### 4.1.2.	<TC-Server-Switch-002> (Switch out servers)
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+| Test case |  |  |  |
+| ID: | TC-SERVER-SWITCH-002 |  |  |
+| Name: | Switch out servers |  |  |
+| Req.-ID: | REQ10, REQ30 |  |  |
+| Description: | The test case verifies the correct functionality of switching out a currently used server with another one. It verifies the display of an error message in case the given URL is incorrect.
+The test case uses the predefined server-URLs that are already provided within the application itself as test data.
+The test set up consists of a computer, with an active internet connection and a working browser.
+ |  |  |
+| Test steps |  |  |  |
+| Step | Action | Expected result | Actual result |
+| 1 | Click on the button “Server Menu” in the upper right corner | Dropdown server menu opens, providing an input field for a server URL as well as some predefined AAS-server URLs | The dropdown server menu is opening, it provides an input field for a server URL and four predefined AAS-server URLs |
+| 2 | Click on one of the predefined Server-URLs | The selected URL is displayed as the current server and its assets are loaded on the left side of the screen (names and preview images) | The current server is displayed after selection and its assets are shown on the left side with names and preview images |
+| 3 | Click on a different predefined Server-URL | The current server information in the top right corner switches to the newly selected server.
+The assets of the old server disappear from the left side of the window and only the assets of the new URL are displayed.
+ | The new server is displayed after selection and its assets are shown on the left side with names and preview images. The old assets disappeared. |
+| Tester: | Tom Engelmann |  |  |
+| Date: | 10.05.2023 |  |  |
+| Test case result: | PASS |  |  |
+
+### 4.1.3.	<TC-Server-Load-003> (Display all assets of server)
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+| Test case |  |  |  |
+| ID: | TC-SERVER-LOAD-003 |  |  |
+| Name: | Display all assets of server |  |  |
+| Req.-ID: | REQ10, REQ30 |  |  |
+| Description: | The test case verifies the correct functionality of displaying all assets which are contained in the currently used server. 
+The test case uses the server-URL specified in TD-002
+The test set up consists of a computer, with an active internet connection and a working browser.
+ |  |  |
+| Test steps |  |  |  |
+| Step | Action | Expected result | Actual result |
+| 1 | Click on the button “Server Menu” in the upper right corner | Dropdown server menu opens, providing an input field for a server URL as well as some predefined AAS-server URLs | The dropdown server menu is opening, it provides an input field for a server URL and four predefined AAS-server URLs |
+| 2 | Click on the text input field for the server URL and type in the server-URL specified in TD-002. Then click on the “Add Server” button | The selected URL is displayed as the current server and its assets are loaded on the left side of the screen. (names and preview images) The exact same assets that are specified as expected results in TD-002 are displayed. | After input of the URL listed in TD-002 the expected result is equivalent to the actual result |
+| Test Data |  |  |  |
+| ID: | TD-002 |  |  |
+| Dataset | URL | Expected result | Actual result |
+| 1 | https://ccae4836-001e-48c2-a4f9-235554f9400b.ma.bw-cloud-instance.org/  | [REGISTRY,
+Norgren_B84G_4GK_AP3_RME,
+Norgren_ISOLine_PRA_802032_M_100,
+ARGO-HYTOS Filter Element EXAPOR MAX3,
+ARGO_HYTOS_Return_Filter_ES075,
+Parker_D1FPE50MB9NB0_ISDE8HU,
+Parker_HMI-2203250342054_HGDK8HU,
+Parker_PV046R2L1T1NMMC_JU64L8HZ,
+AAS_Type_CD55B20_50,
+AAS_Type_JSY205220,
+AAS_Demo_4WRPEH6,
+AAS_Demo_CytroPac,
+AAS_R412026837,
+AAS_R481712899,
+AAS_Type_SPAU-P10R-T-G18M-L-PNLK-PNVBA-M8D,
+AAS_Type_VUVS-L25-M52-AD-G14-F8-1C1,
+AAS_Type_DSBC-63-125-PPVA-N3,
+ExampleMotor]
+ | [REGISTRY,
+Norgren_B84G_4GK_AP3_RME,
+Norgren_ISOLine_PRA_802032_M_100,
+ARGO-HYTOS Filter Element EXAPOR MAX3,
+ARGO_HYTOS_Return_Filter_ES075,
+Parker_D1FPE50MB9NB0_ISDE8HU,
+Parker_HMI-2203250342054_HGDK8HU,
+Parker_PV046R2L1T1NMMC_JU64L8HZ,
+AAS_Type_CD55B20_50,
+AAS_Type_JSY205220,
+AAS_Demo_4WRPEH6,
+AAS_Demo_CytroPac,
+AAS_R412026837,
+AAS_R481712899,
+AAS_Type_SPAU-P10R-T-G18M-L-PNLK-PNVBA-M8D,
+AAS_Type_VUVS-L25-M52-AD-G14-F8-1C1,
+AAS_Type_DSBC-63-125-PPVA-N3,
+ExampleMotor]
+PASS |
+| Tester: | Tom Engelmann |  |  |
+| Date: | 10.05.2023 |  |  |
+| Test case result: | PASS |  |  |
