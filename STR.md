@@ -54,8 +54,14 @@ Technical Documentation: Tom Engelmann ([inf21010@lehre.dhbw-stuttgart.de](mailt
 - [3 Test objects](#3-Test-objects)
 - [4 Test cases](#4-Test-cases)
   * [4.1 Test suite TS-Server](#41-Test-suite-TS-Server)
-    * [4.1.1 Hello](#411-hello) 
+    * [4.1.1 TC-Server-Import-001 (Import server by URL)](#411-TC-Server-Import-001-Import-server-by-URL)
+    * [4.1.2 TC-Server-Switch-002 (Switch out servers)](#412-TC-Server-Switch-002-Switch-out-servers) 
+    * [4.1.3 TC-Server-Load-003 (Display all assets of server)](#413-TC-Server-Load-003-Display-all-assets-of-server)  
   * [4.2 Test suite TS-Asset](#42-Test-suite-TS-Asset)
+    * [4.2.1 TC-Asset-Browse-001 (Browse through different assets)](#421-TC-Asset-Browse-001-Browse-through-different-assets)
+    * [4.2.2 TC-Asset-Search-002 (Search for asset by name)](#422 TC-Asset-Search-002-Search-for-asset-by-name)
+    * [4.2.3 TC-Asset-Filter-003 (Filter for asset by manufacturer name)](#423-TC-Asset-Filter-003-Filter-for-asset-by-manufacturer-name)
+    * [4.2.4 TC-Asset-Sort-004 (Sort assets by their manufacturing year)](#424-TC-Asset-Sort-004-Sort-assets-by-their-manufacturing-year)-
 
 # 1.	Scope
 The System Test Report (STR) records the outcomes of tests that originated from the System Test Plan (STP). It comprises the test cases outlined in the STP, along with their corresponding results obtained from carrying out the test plan. 
