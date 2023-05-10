@@ -63,3 +63,10 @@ The assets are stored in a JSON including the asset-data and submodels.
 Every asset in the JSON is mapped to a button. These buttons are listed one below the other on the website.
 Every submodel of one asset is mapped to a button with the submodels name on it. Theses buttons are on the detail view of the associated asset.
 # 7 Module Tests
+
+The functionalities have been tested in the test suite TS-Asset with the test cases TC-Asset-Browse-001 and the the test suite TS-Server with the test case TC-Server-Load-003.
+
+In TC-Server-Load-003 the functionality of displaying all assets has been tested. It passed the test and produced the expected results.
+
+In TC-Asset-Browse-001 the functionality of selecting one of the displayed assets to see more information about it has been tested. It passed the test and produced the expected results.
+
