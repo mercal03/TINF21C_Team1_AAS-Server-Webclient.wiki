@@ -1,4 +1,4 @@
-# Welcome to our AAS-Server_Webclient!
+# Welcome to our AAS-Server-Webclient!
 
 ## About
 An asset administartion shell (AAS) provides and stores information about assets in the form of their digital twins. 
