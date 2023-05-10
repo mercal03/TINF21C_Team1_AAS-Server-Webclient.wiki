@@ -66,3 +66,8 @@ The JavaScript fetch API is used to do the requests to the AASX server when the 
 ```
 A further request is then sent to the server for each submodel of an asset. These submodels are requestsd from `<serverAddress>/shells/assetID/submodels/submodelID/submodel`. This request returns all data to the requested submodel. A JSON of every asset and every submodel is locally stored in the browser after all requests are finished.
 # 7 Module Tests
+The functionalities have been tested in the test suite <TS-Server> with the test cases <TC-Server-Import-001>, <TC-Server-Switch-002>, <TC-Server-Load-003>.
+
+The import of an AAS-server has been tested in <TC-Server-Import-001>. It passed the test and produced the expected results.
+Switching out a currently used server with another one has been tested in <TC-Server-Switch-002>. It passed the test and produced the expected results.
+The correct display of all assets which are contained in the currently used server has been tested in <TC-Server-Load-003>. It passed the test and produced the expected results.
