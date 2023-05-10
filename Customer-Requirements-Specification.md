@@ -36,7 +36,7 @@
 - [Product Data](#product-data)
   - [/LD10/ Data](#ld10-data)
 - [Other Product Characteristics](#other-product-characteristics)
-    - [/NF10/ GUI](#nf10-gui)
+    - [/NF10/ Intuitive GUI](#nf10-intuitive-gui)
     - [/NF20/ Browser](#nf20-browser)
     - [/NF30/ Efficiency](#nf30-efficiency)
     - [/NF40/ Usability](#nf40-usability)
@@ -206,7 +206,7 @@ The data displayed in the webpage is delivered through an AAS-Server with REST-C
 
 This section describes the already known non-functional requirements for the product.
 
-### /NF10/ GUI
+### /NF10/ Intuitive GUI
 
 The webpage shall display a graphical user interface (GUI) to the user. This GUI must display every function provided to the user in a simple and intuitive way. It will be the only way to interact with the application.
 
