@@ -31,7 +31,9 @@ The page and its elements can be seperated in the following parts:
 ![image](https://github.com/mercal03/TINF21C_Team1_AAS-Server-Webclient/assets/96551244/4819ad48-654e-491c-90c6-d798d250ca23)
 
 Part 1: Server Menu
+
 Part 2: Filter Menu
+
 Part 3: Asset View
 
 ### 3.1.	Server Menu
