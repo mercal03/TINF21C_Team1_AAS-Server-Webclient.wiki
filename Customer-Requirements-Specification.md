@@ -58,7 +58,7 @@ The following business processes, use cases and features shall be supported by t
 ### \<BP.001\>: Find digital twin
 
 | Triggering Event: | The user wants to find a digital twin in an AAS-Server |
-| .. | .. | ..
+| -- | -- |
 | Result: | The user can search, filter or browse through the digital twins shown on the webpage and receive further information at will. |
 | Involved Roles: | User |
 
