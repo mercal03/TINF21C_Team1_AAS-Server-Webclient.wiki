@@ -41,6 +41,12 @@ Developer: Severin Helms ([21047@lehre.dhbw-stuttgart.de](mailto:21047@lehre.dhb
 
 Technical Documentation: Tom Engelmann ([inf21010@lehre.dhbw-stuttgart.de](mailto:inf21010@lehre.dhbw-stuttgart.de))
 
+| _Version_ | _Date_ | _Author_ | _Comment_ |
+| --- | --- | --- | --- |
+| 0v1 | 04.05.2023 | Tom Engelmann | Creation and basic setup |
+| 0v2 | 06.05.2023 | Tom Engelmann | Layouting |
+| 1v0 | 10.05.2023 | Tom Engelmann | Testing |
+
 
 # Table of contents
 - [1 Quick start](#1-Quick-start)
