@@ -176,13 +176,13 @@ The system shall be able to handle errors (no entries found, unexpected errors, 
 
 and throw an error to the user.
 
-### /REQ40/ GUI
+### /REQ40/ Display content in a clear way
 
-The webpage should display a graphical user interface. The user will interact with this GUI for every other functionality of the webpage.
+The entries including the digital twins are shown in a clear and readable way as a list one entry under the other while more information can be seen when clicking on the asset.
 
-### /REQ50/ Display content in a clear way
+### Display digital twin
 
-The entries including the digital twins are shown in a clear and readable way as a list one entry under the other.
+The user should be able to see more information about the digital twin.
 
 ### /REQ60/ Sort by year
 
