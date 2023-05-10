@@ -4,6 +4,7 @@
 | --- | --- | --- | --- |
 | 0.1 | 09.05.2023 | Samara Dominik | Created, set up basic structure |
 | 0.2 | 09.05.2023 | Marcel Hintze  | Add Implementation |
+| 0.3 | 10.05.2023 | Samara Dominik | Added Scope, Glossary |
 
 
 # Table of contents
@@ -19,7 +20,10 @@
 - [7 Module Tests](#7-Module-Tests)
 
 # 1 Scope
+The primary focus of the 'Display Assets' module is to handle the rendering and presentation of assets and their associated data obtained from a JSON file provided by the AAS server
 # 2 Glossary
+* AAS: Asset Administration Shell
+* AASX: file format to store an asset
 # 3 Module Requirements
 ## 3.1 User View
 ## 3.2 Requirements
