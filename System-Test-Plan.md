@@ -5,7 +5,7 @@
 | 0.1 | 27.04.2023 | Anja Niedermeier | Created, set up basic structure |
 | 0.3 | 28.04.2023 | Anja Niedermeier | Add Introduction and Test Strategy |
 | 1.0 | 03.05.2023 | Anja Niedermeier | Add test cases and finalize document |
-| 1.1 | 09.05.2023 | Anja Niedermeier | Renumbering and final adjustments |
+| 1.1 | 09.05.2023 | Anja Niedermeier | Rename requirements, final adjustments |
 
 # Table of contents
 - [1 Introduction](#1-introduction)
