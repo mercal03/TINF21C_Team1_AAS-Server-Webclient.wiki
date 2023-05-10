@@ -3,6 +3,9 @@
 | _Version_ | _Date_ | _Author_ | _Comment_ |
 | --- | --- | --- | --- |
 | 0.1 | 09.05.2023 | Samara Dominik | Created, set up basic structure |
+| 0.2 | 09.05.2023 | Severin Helms  | Added Scope and User View |
+| 0.3 | 10.05.2023 | Severin Helms  | Added Requirements |
+| 0.4 | 10.05.2023 | Severin Helms  | Added Implementation |
 
 
 # Table of contents
