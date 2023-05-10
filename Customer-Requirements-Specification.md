@@ -160,29 +160,41 @@ The following business processes, use cases and features shall be supported by t
 | _Involved Users:_ | _Every end-user of the application._ |
 | _Triggering Event:_ | _The user enters wished sorting criteria in designated area._ |
 
-## Features
+## Requirements
 
-### /LF10/ Import server
+### /REQ10/ Import server
 
 The webpage should be able to import a server by its URL and display its content.
 
-### /LF20/ Server validation
+### /REQ20/ Server validation
 
 The system shall be able to detect false server-URLs when adding a new server and throw an error to the user.
 
-### /LF30/ Error handling
+### /REQ30/ Error handling
 
 The system shall be able to handle errors (no entries found, unexpected errors, false server-ULR, ...)
 
 and throw an error to the user.
 
-### /LF40/ GUI
+### /REQ40/ GUI
 
 The webpage should display a graphical user interface. The user will interact with this GUI for every other functionality of the webpage.
 
-### /LF50/ Display content in a clear way
+### /REQ50/ Display content in a clear way
 
 The entries including the digital twins are shown in a clear and readable way as a list one entry under the other.
+
+### /REQ60/ Sort by year
+
+The user should be able to sort the displayed assets by manufacturing year.
+
+### /REQ70/ Filter for manufacturer
+
+The user should be able to filter the assets by manufacturer.
+
+### /REQ80/ Search for digital twin
+
+The user should be able to search for digital twins by entering the name of the asset.
 
 # Product Data
 
