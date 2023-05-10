@@ -8,6 +8,7 @@
 | 0.4 | 10.05.2023 | Severin Helms  | Add Requirements |
 | 0.5 | 10.05.2023 | Severin Helms  | Add Implementation |
 | 0.6 | 10.05.2023 | Samara Dominik | Enhance Scope, add Glossary |
+| 0.7 | 10.05.2023 | Samara Dominik | Added Design |
 
 
 # Table of contents
@@ -41,6 +42,15 @@ The user can search for digital twins by entering the name of the asset.
 ## 3.3 Module Context
 # 4 Analysis
 # 5 Design
+The filtering, sorting, and search functionalities are all positioned in a separated bar below the Webclient-header. This ensures quick and easy access for users.The filtering for manufacturer and sorting by year features have own drop-down menus, providing users with a efficient selection process.
+The search bar is equipped with input assistance, additionally, an extra button allows users to delete their search query directly, eliminating the need to manually erase the entire entry.
+
+![image](https://github.com/mercal03/TINF21C_Team1_AAS-Server-Webclient/assets/114293530/82cf7653-8863-44d3-91f4-f756e517e1af)
+![image](https://github.com/mercal03/TINF21C_Team1_AAS-Server-Webclient/assets/114293530/918c4068-4456-46f4-a21b-7f6889912d89)
+![image](https://github.com/mercal03/TINF21C_Team1_AAS-Server-Webclient/assets/114293530/1fd73500-bbcc-4742-a774-da52d62ee5d8)
+![image](https://github.com/mercal03/TINF21C_Team1_AAS-Server-Webclient/assets/114293530/592f1ca8-9d7b-4343-8395-f6faad25a301)
+
+Additional details on our Usability Concept can be found on the Usability-Concept-page.
 # 6 Implementation
 All functions are implemented with java script.
 ## /REQ60/ Sort by year
