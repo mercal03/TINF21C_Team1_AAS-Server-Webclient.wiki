@@ -1,24 +1,3 @@
-|  |  |  |  |
-| --- | --- | --- | --- |
-| Test case |  |  |  |
-| ID: |  |  |  |
-| Name: |  |  |  |
-| Req.-ID: |  |  |  |
-| Description: |  |  |  |
-| Test steps |  |  |  |
-| Step | Action | Expected result | Actual result |
-| 1 |  |  |  |
-| 2 |  |  |  |
-| 3 |  |  |  |
-| Test Data |  |  |  |
-| ID: |  |  |  |
-| Dataset | URL | Expected result | Actual result |
-|  |  |  |  |
-|  |  |  |  |
-| Tester: | Tom Engelmann |  |  |
-| Date: | 10.05.2023 |  |  |
-| Test case result: | PASS |  |  |
-
 # Changelog
 
 | _Version_ | _Date_ | _Author_ | _Comment_ |
@@ -70,12 +49,12 @@ Technical Documentation: Tom Engelmann ([inf21010@lehre.dhbw-stuttgart.de](mailt
 
 
 # Table of contents
-- [1 Quick start](#1-Quick-start)
-- [2 Setup](#2-Setup)
-- [3 AAS web-tool](#3-AAS-web-tool)
-  * [3.1 Server Menu](#31-Server-Menu)
-  * [3.2 Filter Menu](#32-Filter-Menu)
-  * [3.3 Asset View](#33-Asset-View)
+- [1 Scope](#1-Scope)
+- [2 Definitions](#2-Definitions)
+- [3 Test objects](#3-Test-objects)
+- [4 Test cases](#4-Test-cases)
+  * [4.1 Test suite TS-Server](#41-Test-suite-TS-Server)
+  * [4.2 Test suite TS-Asset](#42-Test-suite-TS-Asset)
 
 # 1.	Scope
 The System Test Report (STR) records the outcomes of tests that originated from the System Test Plan (STP). It comprises the test cases outlined in the STP, along with their corresponding results obtained from carrying out the test plan. 
@@ -220,6 +199,24 @@ The following test object will be examined:
 | 1 | Click on the manufacturer button within the filter bar above the assets | A drop-down menu appears with all the manufacturers that can be found in the assets of the connected server. | A drop-down menu appeared listing all manufacturers and an “All”-option |
 | 2 | Select one of the drop-down options | All assets are displayed that are from the selected manufacturer. | All assets were shown correctly from the chosen manufacturer. “All”-optionen worked as well. |
 | 3 | Click on the cross next to the search input field | All assets are displayed again. | Filter was removed successfully. |
+| Tester: | Tom Engelmann |  |  |
+| Date: | 10.05.2023 |  |  |
+| Test case result: | PASS |  |  |
+
+### 4.2.4.	TC-Asset-Sort-004 (Sort assets by their manufacturing year)
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+| Test case |  |  |  |
+| ID: | TC-ASSET-SORT-004 |  |  |
+| Name: | Sort assets by their manufacturing year |  |  |
+| Req.-ID: | REQ60 |  |  |
+| Description: | The test case verifies the correct functionality of sorting the assets by the year of their manufacturing. The test set up consists of a computer, with an active internet connection and a working browser. Additionally, the application must already have a working connection to an AAS-Server, meaning that its different assets are already loaded on to the left side of the screen. |  |  |
+| Test steps |  |  |  |
+| Step | Action | Expected result | Actual result |
+| 1 | Click on the “Year” - button within the filter bar above the assets | A drop-down menu appears with the options “oldest first” and “newest first” | The drop-down menu appeared with the two mentioned options |
+| 2 | Select the option “oldest first” | All assets are sorted from oldest to newest asset | The assets are sorted correctly beginning with the oldest asset |
+| 3 | Select the option “newest first” | All assets are sorted from newest to oldest now | The assets are sorted correctly beginning with the newest |
 | Tester: | Tom Engelmann |  |  |
 | Date: | 10.05.2023 |  |  |
 | Test case result: | PASS |  |  |
