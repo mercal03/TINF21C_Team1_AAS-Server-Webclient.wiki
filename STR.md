@@ -2,7 +2,7 @@
 
 | _Version_ | _Date_ | _Author_ | _Comment_ |
 | --- | --- | --- | --- |
-| 1.0 | 10.05.2023 | Tom Engelmann | Created User manual |
+| 1.0 | 10.05.2023 | Tom Engelmann | Created STR |
 
 # System Test Report
 
