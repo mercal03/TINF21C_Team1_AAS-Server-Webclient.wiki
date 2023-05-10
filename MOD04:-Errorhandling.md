@@ -5,6 +5,7 @@
 | 0.1 | 09.05.2023 | Samara Dominik | Created, set up basic structure |
 | 0.2 | 09.05.2023 | Marcel Hintze | Added Implementation |
 | 0.3 | 10.05.2023 | Samara Dominik | Added Scope, Glossary |
+| 0.4 | 10.05.2023 | Samara Dominik | Added Design |
 
 
 # Table of contents
@@ -30,6 +31,14 @@ Error handling plays a vital role in ensuring the usability and reliability of o
 ## 3.3 Module Context
 # 4 Analysis
 # 5 Design
+On our webpage we want to provide an intuitive error handling mechanism. When a user performs a search that does not yield any results, an error message stating "No entries found" is triggered. This error message is designed to be familiar to users, resembling error messages commonly found on larger websites. This familiarity ensures that users are not confused by the error message and understand how to proceed.
+The error message is displayed in a clear and visible manner when the error occurs, ensuring that users can easily identify and acknowledge it. 
+Whenever the user clicks on an Asset, the error messages will vanish again.
+
+![image](https://github.com/mercal03/TINF21C_Team1_AAS-Server-Webclient/assets/114293530/193f68c2-2830-4dda-8a09-88560bc575fc)
+![image](https://github.com/mercal03/TINF21C_Team1_AAS-Server-Webclient/assets/114293530/09d7ccb5-b1fc-4626-aea9-3310e1d65fbc)
+
+Additional details on our Usability Concept can be found on the Usability-Concept-page.
 # 6 Implementation
 When the searchbar can't find a asset the following errormessage will be shown:
 
