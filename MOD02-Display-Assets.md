@@ -5,6 +5,7 @@
 | 0.1 | 09.05.2023 | Samara Dominik | Created, set up basic structure |
 | 0.2 | 09.05.2023 | Marcel Hintze  | Add Implementation |
 | 0.3 | 10.05.2023 | Samara Dominik | Added Scope, Glossary |
+| 0.4 | 10.05.2023 | Samara Dominik | Added Design |
 
 
 # Table of contents
@@ -30,6 +31,10 @@ The primary focus of the 'Display Assets' module is to handle the rendering and 
 ## 3.3 Module Context
 # 4 Analysis
 # 5 Design
+Once the AASX server is loaded, the assets can be displayed in two different ways. The first option is a sidebar on the left that provides a overview of all the assets available on the server. The second option allows the user to access more specific information about an asset by clicking on it. When the user clicks on an asset, the relevant details are displayed on the right-centred side of the screen, presented in a logically structured manner, to help the user find informations faster.
+![image](https://github.com/mercal03/TINF21C_Team1_AAS-Server-Webclient/assets/114293530/a4a52880-a66b-4faf-9ae2-7a6b94a359e6)
+
+Additional details on our Usability Concept can be found on the Usability-Concept-page.
 # 6 Implementation
 The assets are stored in a JSON including the asset-data and submodels.
 ```json
