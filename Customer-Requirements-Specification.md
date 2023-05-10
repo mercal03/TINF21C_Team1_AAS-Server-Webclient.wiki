@@ -6,7 +6,8 @@
 | 0.2 | 23.10.2022 | Martin Rittmann | Added Product Usage |
 | 0.3 | 02.11.2022 | Martin Rittmann | Added non functional requirements |
 | 1.0 | 04.11.2022 | Martin Rittmann | Final draft of the CRS |
-| 2.0 | 20.11.2022 | Martin Rittmann | Feedback applied |
+| 2.0 | 20.11.2022 | Martin Rittmann | Feedback applied (remove add server from business process and add new figures |
+| 2.1 | 10.05.2023 | Martin Rittmann | Small changes, fixed typos, formulations |
 
 # Table of contents
 
@@ -23,12 +24,15 @@
     - [\<UC.005\>: Search for digital twin](#uc005-search-for-digital-twin)
     - [\<UC.006\>: Filter entries](#uc006-filter-entries)
     - [\<UC.007\>: Sort entries](#uc007-sort-entries)
-  - [Features](#features)
-    - [/LF10/ Import server](#lf10-import-server)
-    - [/LF20/ Server validation](#lf20-server-validation)
-    - [/LF30/ Error handling](#lf30-error-handling)
-    - [/LF40/ GUI](#lf40-gui)
-    - [/LF50/ Display content in a clear way](#lf50-display-content-in-a-clear-way)
+  - [Requirements](#requirements)
+    - [/REQ10/ Import server](#req10-import-server)
+    - [/REQ20/ Server validation](#req20-server-validation)
+    - [/REQ30/ Error handling](#req30-error-handling)
+    - [/REQ40/ Display content in a clear way](#req40-display-content-in-a-clear-way)
+    - [/REQ50/ Display digital twin](#req50-display-digital-twin)
+    - [/REQ60/ Sort by year](#req60-sort-by-year)
+    - [/REQ70/ Filter for manufacturer](#req70-filter-for-manufacturer)
+    - [/REQ80/ Search for digital twin](#req80-search-for-digital-twin)
 - [Product Data](#product-data)
   - [/LD10/ Data](#ld10-data)
 - [Other Product Characteristics](#other-product-characteristics)
