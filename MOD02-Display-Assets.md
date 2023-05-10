@@ -7,6 +7,7 @@
 | 0.3 | 10.05.2023 | Samara Dominik | Added Scope, Glossary |
 | 0.4 | 10.05.2023 | Samara Dominik | Added Design |
 | 0.5 | 10.05.2023 | Martin Rittmann | Added Module Requirements, Analysis|
+| 0.6 | 10.05.2023 | Tom Engelmann | Added Module Tests|
 
 
 # Table of contents
