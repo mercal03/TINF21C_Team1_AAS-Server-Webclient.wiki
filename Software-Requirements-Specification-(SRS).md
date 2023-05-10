@@ -8,6 +8,38 @@
 | 0.4 | 03.05.2023 | S. Helms | Added final requirements |
 | 0.5 | 3.05.2023 | S. Helms | Added Analysis |
 
+# Table of contents
+
+- [Purpose](#purpose)
+- [Product Environment](#product-environment)
+- [Use Cases](#use-cases)
+  - [\<UC.001\>: Add AAS-Server](#uc001-add-aas-server)
+  - [\<UC.002\>: Browse through digital twins](#uc002-browse-through-digital-twins)
+  - [\<UC.003\>: Display digital twin](#uc003-display-digital-twin)
+  - [\<UC.004\>: Search for digital twin](#uc004-search-for-digital-twin)
+  - [\<UC.005\>: Filter for manufacturer](#uc005-filter-for-manufacturer)
+  - [\<UC.006\>: Sort by year](#uc006-sort-by-year)
+- [Product Requirements](#product-requirements)
+  - [/LF10/ Import Server](#lf10-import-server)
+  - [/LF20/ Server validation](#lf20-server-validation)
+  - [/LF30/ Error handling](#lf30-error-handling)
+  - [/LF40/ Display content in a clear way](#lf40-display-content-in-a-clear-way)
+  - [/LF50/ Display digital twin](#lf50-display-digital-twin)
+  - [/LF60/ Sort by year](#lf60-sort-by-year)
+  - [/LF70/ Filter for manufacturer](#lf70-filter-for-manufacturer)
+  - [/LF80/ Search for digital twin](#lf80-search-for-digital-twin)
+- [Non-functional Requirements](#non-functional-requirements)
+  - [/NF10/ GUI](#nf10-gui)
+  - [/NF20/ Browser](#nf20-browser)
+  - [/NF30/ Efficiency](#nf30-efficiency)
+  - [/NF40/ Usability](#nf40-usability)
+- [Data Model](#data-model)
+  - [/LF10/ Data](#lf10-data)
+- [Analysis of Existing Solutions](#analysis-of-existing-solutions)
+  - [Admin-shell-io.com](#admin-shell-iocom)
+  - [ZVEI Online Demonstrator](#zvei-online-demonstrator)
+  - [Demo Digital Twin Stahl](#demo-digital-twin-stahl)
+
 # Purpose
 
 The ultimate end goal of this software shall be that the web-based-interface written in java-script displays the products in a user-friendly and structured way. It should be possible to search for products and filter them. It should also be possible to add new servers.
@@ -211,7 +243,7 @@ The data displayed in the webpage is delivered through an AAS-Server with REST-C
 | The list shows the assets clearly | There are no names in the asset selection |
 | The submodels are clear and structured ||
 
-## [demo-digital-twin.r-stahl.com/](https://demo-digital-twin.r-stahl.com/)
+## [Demo Digital Twin Stahl](https://demo-digital-twin.r-stahl.com/)
 
 <img src="https://github.com/mercal03/TINF21C_Team1_AAS-Server-Webclient/assets/67066312/e37d6d98-d960-4e34-830d-51d25bf92a7c" height=500>
 
