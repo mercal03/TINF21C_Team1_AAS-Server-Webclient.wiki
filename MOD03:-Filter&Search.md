@@ -24,16 +24,6 @@
 ## 3.1 User View
 Once the user has entered the site and loaded a server, there is the possibility to filter by year and manufacturer name or search directly for an asset using a search box. If the user clicks on the year filtering, a drop-down menu with sorting options opens. If the user clicks on the manufacturer name, a drop-down menu also opens with the selection of the Manufacturer-Name.
 ## 3.2 Requirements
-### /LF10/ Import Server
-The webpage should be able to import a server by its URL and display its content.
-### /LF20/ Server validation
-The system shall be able to detect false server-URLs when adding a new server and throw an error to the user.
-### /LF30/ Error handling
-The system shall be able to handle errors (no entries found, unexpected errors, false server-URL, …) and throw an error to the user.
-### /LF40/ Display content in a clear way
-The entries including the digital twins are shown in a clear and readable way as a list one entry under the other.
-### /LF50/ Display digital twin
-The user should be able to see more information about the digital twin.
 ### /LF60/ Sort by year
 The user should be able to sort the displayed assets by manufacturer year.
 ### /LF70/ Filter for manufacturer
