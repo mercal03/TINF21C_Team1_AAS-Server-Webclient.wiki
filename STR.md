@@ -93,8 +93,8 @@ The following test object will be examined:
 | 1 | Build v1.0 (commit d5094d5) | AAS-Webclient | User friendly web-tool for displaying AAS-Servers and its contents while providing filter and search functionalities |
 
 # 4.	Test cases
-## 4.1.	Test suite <TS-Server>
-### 4.1.1.	<TC-Server-Import-001> (Import server by URL)
+## 4.1.	Test suite TS-Server
+### 4.1.1.	TC-Server-Import-001 (Import server by URL)
 
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -118,7 +118,7 @@ The following test object will be examined:
 | Date: | 10.05.2023 |  |  |
 | Test case result: | PASS |  |  |
 
-### 4.1.2.	<TC-Server-Switch-002> (Switch out servers)
+### 4.1.2.	TC-Server-Switch-002 (Switch out servers)
 
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -128,8 +128,7 @@ The following test object will be examined:
 | Req.-ID: | REQ10, REQ30 |  |  |
 | Description: | The test case verifies the correct functionality of switching out a currently used server with another one. It verifies the display of an error message in case the given URL is incorrect.
 The test case uses the predefined server-URLs that are already provided within the application itself as test data.
-The test set up consists of a computer, with an active internet connection and a working browser.
- |  |  |
+The test set up consists of a computer, with an active internet connection and a working browser. |  |  |
 | Test steps |  |  |  |
 | Step | Action | Expected result | Actual result |
 | 1 | Click on the button “Server Menu” in the upper right corner | Dropdown server menu opens, providing an input field for a server URL as well as some predefined AAS-server URLs | The dropdown server menu is opening, it provides an input field for a server URL and four predefined AAS-server URLs |
@@ -151,8 +150,7 @@ The assets of the old server disappear from the left side of the window and only
 | Req.-ID: | REQ10, REQ30 |  |  |
 | Description: | The test case verifies the correct functionality of displaying all assets which are contained in the currently used server. 
 The test case uses the server-URL specified in TD-002
-The test set up consists of a computer, with an active internet connection and a working browser.
- |  |  |
+The test set up consists of a computer, with an active internet connection and a working browser.|  |  |
 | Test steps |  |  |  |
 | Step | Action | Expected result | Actual result |
 | 1 | Click on the button “Server Menu” in the upper right corner | Dropdown server menu opens, providing an input field for a server URL as well as some predefined AAS-server URLs | The dropdown server menu is opening, it provides an input field for a server URL and four predefined AAS-server URLs |
