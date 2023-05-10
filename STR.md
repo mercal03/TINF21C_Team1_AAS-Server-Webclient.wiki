@@ -126,16 +126,12 @@ The following test object will be examined:
 | ID: | TC-SERVER-SWITCH-002 |  |  |
 | Name: | Switch out servers |  |  |
 | Req.-ID: | REQ10, REQ30 |  |  |
-| Description: | The test case verifies the correct functionality of switching out a currently used server with another one. It verifies the display of an error message in case the given URL is incorrect.
-The test case uses the predefined server-URLs that are already provided within the application itself as test data.
-The test set up consists of a computer, with an active internet connection and a working browser. |  |  |
+| Description: | The test case verifies the correct functionality of switching out a currently used server with another one. It verifies the display of an error message in case the given URL is incorrect. The test case uses the predefined server-URLs that are already provided within the application itself as test data. The test set up consists of a computer, with an active internet connection and a working browser. |  |  |
 | Test steps |  |  |  |
 | Step | Action | Expected result | Actual result |
 | 1 | Click on the button “Server Menu” in the upper right corner | Dropdown server menu opens, providing an input field for a server URL as well as some predefined AAS-server URLs | The dropdown server menu is opening, it provides an input field for a server URL and four predefined AAS-server URLs |
 | 2 | Click on one of the predefined Server-URLs | The selected URL is displayed as the current server and its assets are loaded on the left side of the screen (names and preview images) | The current server is displayed after selection and its assets are shown on the left side with names and preview images |
-| 3 | Click on a different predefined Server-URL | The current server information in the top right corner switches to the newly selected server.
-The assets of the old server disappear from the left side of the window and only the assets of the new URL are displayed.
- | The new server is displayed after selection and its assets are shown on the left side with names and preview images. The old assets disappeared. |
+| 3 | Click on a different predefined Server-URL | The current server information in the top right corner switches to the newly selected server. The assets of the old server disappear from the left side of the window and only the assets of the new URL are displayed. | The new server is displayed after selection and its assets are shown on the left side with names and preview images. The old assets disappeared. |
 | Tester: | Tom Engelmann |  |  |
 | Date: | 10.05.2023 |  |  |
 | Test case result: | PASS |  |  |
@@ -148,9 +144,7 @@ The assets of the old server disappear from the left side of the window and only
 | ID: | TC-SERVER-LOAD-003 |  |  |
 | Name: | Display all assets of server |  |  |
 | Req.-ID: | REQ10, REQ30 |  |  |
-| Description: | The test case verifies the correct functionality of displaying all assets which are contained in the currently used server. 
-The test case uses the server-URL specified in TD-002
-The test set up consists of a computer, with an active internet connection and a working browser.|  |  |
+| Description: | The test case verifies the correct functionality of displaying all assets which are contained in the currently used server. The test case uses the server-URL specified in TD-002. The test set up consists of a computer, with an active internet connection and a working browser.|  |  |
 | Test steps |  |  |  |
 | Step | Action | Expected result | Actual result |
 | 1 | Click on the button “Server Menu” in the upper right corner | Dropdown server menu opens, providing an input field for a server URL as well as some predefined AAS-server URLs | The dropdown server menu is opening, it provides an input field for a server URL and four predefined AAS-server URLs |
