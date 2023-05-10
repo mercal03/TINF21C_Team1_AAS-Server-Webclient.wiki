@@ -57,7 +57,28 @@ The search, filter, and sort functions will be separated from the asset display 
 
 **Comments on changes**
 * We wanted to remain a greater overview about all the assets, even if one asset is already opened, which is why we have added a static sidebar that shows all Assets.
-* Since there was no space on the side anymore, we moved the filter and sort functions to the top- this also made more sense, since such functions are often in the top in common shop-websites.
+* Since there was no space on the side anymore, we moved the filter and sort functions to the top- this also made more sense, since such functions are often at the top of common shop-websites.
 * We created the design of the detailed display of an Asset. The information should be structured, according to which technical area they belong to and sorted from most important and frequently needed information at the top, to less frequently needed information on the bottom.
 
 # 5 Design Version 1.0
+**Selecting a Server and display of his contents**
+![image](https://github.com/mercal03/TINF21C_Team1_AAS-Server-Webclient/assets/114293530/9d611bf2-d25a-4b20-862e-b2d7717fb9fd)
+
+**Asset View**
+![image](https://github.com/mercal03/TINF21C_Team1_AAS-Server-Webclient/assets/114293530/cdfb51b1-c67e-468f-b8bb-b6bd45ba28b7)
+
+**Filter and Search** 
+![image](https://github.com/mercal03/TINF21C_Team1_AAS-Server-Webclient/assets/114293530/89208ee2-5a3c-47f1-ae72-fa27e6a142f6)
+![image](https://github.com/mercal03/TINF21C_Team1_AAS-Server-Webclient/assets/114293530/08af7f40-e671-409f-99f9-6f284042854e)
+![image](https://github.com/mercal03/TINF21C_Team1_AAS-Server-Webclient/assets/114293530/e311ba34-340f-4ff1-966b-e83a9f44c1a4)
+
+**Build Version**
+![image](https://github.com/mercal03/TINF21C_Team1_AAS-Server-Webclient/assets/114293530/c584b190-8ee6-4a90-b718-bff05f57cca8)
+
+**Comments on changes**
+* We moved the filter and search functions again, to make the page look even more structured 
+* According to customers feedback we changed the filter-for-year function in a sort by year function, which is also why its design changed 
+* One can search for manufacturer, but also can look through all manufacturers in a list, which ensures, that the user can always find, what he wants, even if he cannot remember the manufacturer name while searching
+* In the search field the user gets now suggestions according to what he types in, to help the user find what he wants even faster
+* Both, when clicked on a server and when clicked on an Asset, the background of the Server/Asset field is coloured to help the user distinguish between chosen Servers/Assets and the others.
+
