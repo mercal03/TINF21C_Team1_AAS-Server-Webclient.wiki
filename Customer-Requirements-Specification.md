@@ -180,7 +180,7 @@ and throw an error to the user.
 
 The entries including the digital twins are shown in a clear and readable way as a list one entry under the other while more information can be seen when clicking on the asset.
 
-### Display digital twin
+### /REQ50/ Display digital twin
 
 The user should be able to see more information about the digital twin.
 
