@@ -36,6 +36,7 @@ The error message is displayed in a clear and visible manner when the error occu
 Whenever the user clicks on an Asset, the error messages will vanish again.
 
 ![image](https://github.com/mercal03/TINF21C_Team1_AAS-Server-Webclient/assets/114293530/193f68c2-2830-4dda-8a09-88560bc575fc)
+
 ![image](https://github.com/mercal03/TINF21C_Team1_AAS-Server-Webclient/assets/114293530/09d7ccb5-b1fc-4626-aea9-3310e1d65fbc)
 
 Additional details on our Usability Concept can be found on the Usability-Concept-page.
