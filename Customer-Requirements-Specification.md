@@ -74,8 +74,7 @@ The following business processes, use cases and features shall be supported by t
 | --- | --- |
 | Use Cases Objective: | User wants to add an AAS-Server by inserting the server's URL manually into the webpage. |
 | System Boundary: | The application itself. |
-| Precondition: | The user needs to have the URL to the AAS-Server.
- The webpage must be open and connected to the Internet. There must not be a currently active AAS-Server. If so, delete it before adding a new one. |
+| Precondition: | The user needs to have the URL to the AAS-Server. The webpage must be open and connected to the Internet. There must not be a currently active AAS-Server. If so, delete it before adding a new one. |
 | Postcondition on success: | The server's content is displayed on the webpage. |
 | Involved Users: | Every end-user of the application. |
 | Triggering Event: | When the user presses "new AAS-Server" on the webpage, enters the URL and presses "Save". |
