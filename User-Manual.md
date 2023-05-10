@@ -4,7 +4,7 @@
 
 ## 1.	Quick start
 
-The AAS Server webclient is an user-friendly web-tool for displaying AAS-Servers and its contents while providing filter and search functionalities
+The AAS Server webclient is an user-friendly web-tool for displaying AAS-Servers and its contents while providing filter and search functionalities.
 For a quick start access the following URL https://mercal03.github.io/TINF21C_Team1_AAS-Server-Webclient/.
 
 ## 2.	Setup
