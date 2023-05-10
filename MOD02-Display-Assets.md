@@ -6,6 +6,7 @@
 | 0.2 | 09.05.2023 | Marcel Hintze  | Add Implementation |
 | 0.3 | 10.05.2023 | Samara Dominik | Added Scope, Glossary |
 | 0.4 | 10.05.2023 | Samara Dominik | Added Design |
+| 0.5 | 10.05.2023 | Martin Rittmann | Added Module Requirements, Analysis|
 
 
 # Table of contents
@@ -27,9 +28,20 @@ The primary focus of the 'Display Assets' module is to handle the rendering and 
 * AASX: file format to store an asset
 # 3 Module Requirements
 ## 3.1 User View
+The user can see all the assets of the server in a listed view. Every item can be clicked after what the detail asset view is shown including a picture and essential information about the asset. For more information there are drop down menus for a intuitive and clear presentation of the information.
 ## 3.2 Requirements
+### /REQ40/ Display content in a clear way
+The entries including the digital twins are shown in a clear and readable way as a list one entry under the other while more information can be seen when clicking on the asset.
+### /REQ50/ Display digital twin
+The user should be able to see more information about the digital twin.
+### /NF10/ Intuitive GUI
+The webpage shall display a graphical user interface (GUI) to the user. This GUI must display every function provided to the user in a simple and intuitive way. It will be the only way to interact with the application.
+### /NF40/ Usability
+A user searching a specific product shall find that product as fast as possible, intuitively know how the webpage works and there shall be enough online documentation for new users. No further training or experience is required.
 ## 3.3 Module Context
+This modules main functionality is to display the data received from MOD01 in a user friendly and intuitive way to build the foundation for further functionalities as seen in MOD03.
 # 4 Analysis
+One of the main reasons for this project was the bad usability of the yet exisiting mainly technical focused websites for AAS servers. This aspect is covered in this module, because here the assets are displayed in the web application. Therefore this module has the function to style the website as well as bringing the JSON files from MOD01 in a useful order to display them. The information must be broken down in categories and loaded in the GUI.
 # 5 Design
 Once the AASX server is loaded, the assets can be displayed in two different ways. The first option is a sidebar on the left that provides a overview of all the assets available on the server. The second option allows the user to access more specific information about an asset by clicking on it. When the user clicks on an asset, the relevant details are displayed on the right-centred side of the screen, presented in a logically structured manner, to help the user find informations faster.
 ![image](https://github.com/mercal03/TINF21C_Team1_AAS-Server-Webclient/assets/114293530/a4a52880-a66b-4faf-9ae2-7a6b94a359e6)
