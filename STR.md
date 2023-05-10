@@ -156,3 +156,23 @@ The following test object will be examined:
 | Tester: | Tom Engelmann |  |  |
 | Date: | 10.05.2023 |  |  |
 | Test case result: | PASS |  |  |
+
+## 4.2.	Test suite TS-Asset
+### 4.2.1.	TC-Asset-Browse-001 (Browse through different assets)
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+| Test case |  |  |  |
+| ID: | TC-ASSET-BROWSE-001 |  |  |
+| Name: | Browse through different assets |  |  |
+| Req.-ID: | REQ40, REQ50 |  |  |
+| Description: | The test case verifies the correct functionality of selecting one of the displayed assets to see more information about it. The test set up consists of a computer, with an active internet connection and a working browser. Additionally, the application must already have a working connection to an AAS-Server, meaning that its different assets are already loaded on to the left side of the screen. |  |  |
+| Test steps |  |  |  |
+| Step | Action | Expected result | Actual result |
+| 1 | Move cursor to the left side of the screen onto the asset view and start scrolling up and down | The asset view scrolls up and down and reveals all assets that are available. | The preview of the assets does scroll up and down with the mouse wheel  |
+| 2 | Click on one of the assets | The space on the right side fills up with a more detailed view of the selected asset, providing an image (if available), its name, as well as information about all the sub models, which can be expanded and collapsed. | Detailed view with its information appeared. Image appeared.
+Expand and collapse functionality worked. |
+| 3 | Click on a different asset | The information about the old asset is replaced by the detailed view about the new asset. All information is replaced. | The detailed view changed to the new asset. Information was updated |
+| Tester: | Tom Engelmann |  |  |
+| Date: | 10.05.2023 |  |  |
+| Test case result: | PASS |  |  |
