@@ -10,6 +10,7 @@
 | 0.6 | 10.05.2023 | Samara Dominik | Enhance Scope, add Glossary |
 | 0.7 | 10.05.2023 | Samara Dominik | Added Design |
 | 0.8 | 10.05.2023 | Martin Rittmann | Add Module Context, Analysis |
+| 0.9 | 10.05.2023 | Tom Engelmann | Add Module Tests |
 
 
 # Table of contents
