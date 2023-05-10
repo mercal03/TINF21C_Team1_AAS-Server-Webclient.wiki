@@ -68,3 +68,13 @@ After selecting a server, the names of the manufacturers are read from the asset
 You can use the search bar to search for a Asset. If you enter a value, the Assets are queried for the name and read out. These are then listed as auto-completion under the search bar. The corresponding attachment can be selected there and will then be displayed.
 
 # 7 Module Tests
+
+The functionalities have been tested in the test suite TS-Asset with the test cases TC-Asset-Search-002, TC-Asset-Filter-003, TC-Asset-Sort-004.
+
+In TC-Asset-Search-002 the functionality of searching for specific assets by their name or by a substring of their name has been tested. It passed the test and produced the expected results.
+
+In <TC-Asset-Filter-003 the functionality of filtering for specific assets by the 
+name of their manufacturer has been tested. It passed the test and produced the expected results.
+
+In TC-Asset-Sort-004> the functionality of sorting the assets by the year of 
+their manufacturing has been tested. It passed the test and produced the expected results.
