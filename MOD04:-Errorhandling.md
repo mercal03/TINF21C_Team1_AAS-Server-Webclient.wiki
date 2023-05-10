@@ -7,6 +7,7 @@
 | 0.3 | 10.05.2023 | Samara Dominik | Added Scope, Glossary |
 | 0.4 | 10.05.2023 | Samara Dominik | Added Design |
 | 0.5 | 10.05.2023 | Martin Rittmann | Add Module Requirements, Analysis |
+| 0.6 | 10.05.2023 | Tom Engelmann | Add Module Tests |
 
 
 # Table of contents
@@ -62,3 +63,14 @@ When the user enters a text as the server address that isn't an url the webclien
 
 When the user wants to sort the assets by year but there isn't an asset with year data the webclient will thow an alert to the user.
 # 7 Module Tests
+
+The functionalities have been tested in the test suite TS-Asset with the test case TC-Asset-Search-002 and in the test suite TS-Server with the test cases TC-Server-Import-001 and TC-Server-Switch-002.
+
+In TC-Server-Import-001 the functionality of the import of an AAS-server by its
+URL has been tested. It verifies the display of an error message in case the given URL is incorrect. It passed the test and produced the expected results.
+
+In TC-Server-Switch-002 the functionality of switching out a currently used 
+server with another one has been tested. It verifies the display of an error message in case the given URL is incorrect. It passed the test and produced the expected results.
+
+In TC-Asset-Search-002 the functionality of searching for specific assets by their name or by a substring of their name has been tested. It has been tested with test data TD-003. Dataset 6 expected an error warning. It passed the test and produced the expected results.
+
