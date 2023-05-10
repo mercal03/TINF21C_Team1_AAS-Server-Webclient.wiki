@@ -59,7 +59,7 @@ Technical Documentation: Tom Engelmann ([inf21010@lehre.dhbw-stuttgart.de](mailt
     * [4.1.3 TC-Server-Load-003 (Display all assets of server)](#413-TC-Server-Load-003-Display-all-assets-of-server)  
   * [4.2 Test suite TS-Asset](#42-Test-suite-TS-Asset)
     * [4.2.1 TC-Asset-Browse-001 (Browse through different assets)](#421-TC-Asset-Browse-001-Browse-through-different-assets)
-    * [4.2.2 TC-Asset-Search-002 (Search for asset by name)](#422 TC-Asset-Search-002-Search-for-asset-by-name)
+    * [4.2.2 TC-Asset-Search-002 (Search for asset by name)](#422-TC-Asset-Search-002-Search-for-asset-by-name)
     * [4.2.3 TC-Asset-Filter-003 (Filter for asset by manufacturer name)](#423-TC-Asset-Filter-003-Filter-for-asset-by-manufacturer-name)
     * [4.2.4 TC-Asset-Sort-004 (Sort assets by their manufacturing year)](#424-TC-Asset-Sort-004-Sort-assets-by-their-manufacturing-year)-
 
