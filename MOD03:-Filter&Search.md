@@ -31,11 +31,11 @@ The scope of this module is to enable users to efficiently search and filter ass
 ## 3.1 User View
 Once the user has entered the site and loaded a server, there is the possibility to filter by year and manufacturer name or search directly for an asset using a search box. If the user clicks on the year filtering, a drop-down menu with sorting options opens. If the user clicks on the manufacturer name, a drop-down menu also opens with the selection of the Manufacturer-Name.
 ## 3.2 Requirements
-### /LF60/ Sort by year
+### /REQ60/ Sort by year
 The user should be able to sort the displayed assets by manufacturer year.
-### /LF70/ Filter for manufacturer
+### /REQ70/ Filter for manufacturer
 The user should be able to filter the assets by manufacturer.
-### /LF80/ Search for digital twin
+### /REQ80/ Search for digital twin
 The user can search for digital twins by entering the name of the asset.
 
 ## 3.3 Module Context
@@ -43,11 +43,11 @@ The user can search for digital twins by entering the name of the asset.
 # 5 Design
 # 6 Implementation
 All functions are implemented with java script.
-## /LF60/ Sort by year
+## /REQ60/ Sort by year
 Filtering by year is done via a dropdown menu. The user selects the type of sorting in the dropdown menu. "Oldest first" or "Newest first". With this input, the assets are sorted by year in ascending or descending order and then output. Since there are also assets without dates, they are appended below the sorted array.
-## /LF70/ Filter for manufacturer
+## /REQ70/ Filter for manufacturer
 After selecting a server, the names of the manufacturers are read from the assets and stored in an array. These are then output as a dropdown under the manufacturer filter. The user can then click on a manufacturer name. The clicked name contains an associated value that can be used to query the assets for the manufacturer name. The assets are then displayed with the associated manufacturer name. You can also search for a manufacturer directly using an input field. The user enters a string that is used to check whether a manufacturer name contains this substring, and then all asstes that match it are displayed.
-## /LF80/ Search for digital twin
+## /REQ80/ Search for digital twin
 You can use the search bar to search for a Asset. If you enter a value, the Assets are queried for the name and read out. These are then listed as auto-completion under the search bar. The corresponding attachment can be selected there and will then be displayed.
 
 # 7 Module Tests
