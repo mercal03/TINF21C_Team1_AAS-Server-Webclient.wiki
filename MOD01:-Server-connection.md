@@ -3,6 +3,8 @@
 | _Version_ | _Date_ | _Author_ | _Comment_ |
 | --- | --- | --- | --- |
 | 0.1 | 09.05.2023 | Samara Dominik | Created, set up basic structure |
+| 0.2 | 09.05.2023 | Marcel Hintze | Added Implementation |
+| 0.3 | 10.05.2023 | Samara Dominik | Added Scope, Glossary |
 
 
 # Table of contents
@@ -18,7 +20,10 @@
 - [7 Module Tests](#7-Module-Tests)
 
 # 1 Scope
+Our Webclient is a surface to display Asset data coming from an AASX servers. As such, it is essential to provide functionality for adding servers and loading their respective data.
 # 2 Glossary
+* AAS: Asset Administration Shell
+* AASX: file format to store an asset
 # 3 Module Requirements
 ## 3.1 User View
 ## 3.2 Requirements
