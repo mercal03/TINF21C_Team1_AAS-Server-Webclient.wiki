@@ -5,6 +5,7 @@
 | 0.1 | 09.05.2023 | Samara Dominik | Created, set up basic structure |
 | 0.2 | 09.05.2023 | Marcel Hintze | Added Implementation |
 | 0.3 | 10.05.2023 | Samara Dominik | Added Scope, Glossary |
+| 0.4 | 10.05.2023 | Samara Dominik | Added Design |
 
 
 # Table of contents
@@ -30,6 +31,9 @@ Our Webclient is a surface to display Asset data coming from an AASX servers. As
 ## 3.3 Module Context
 # 4 Analysis
 # 5 Design
+To speed up the process of connecting to a server within the Webclient, we have implemented a dedicated menu at the top right corner of the webpage. This menu serves as a centralized location for users to search for and select the desired server with which they wish to establish a connection. This ensures that users can manage their server connections more efficiently.
+![image](https://github.com/mercal03/TINF21C_Team1_AAS-Server-Webclient/assets/114293530/213e28cc-a4ac-405b-8b53-77a1b9d86bf8)
+Additional details about our Usability Concept can be found on the Usability-Concept-page.
 # 6 Implementation
 The JavaScript fetch API is used to do the requests to the AASX server when the user adds a server address. All the available assets that a server provides are requestsed from `<serverAddress>/shells`. This endpoint returns a list of strings like the following:
 ```json
