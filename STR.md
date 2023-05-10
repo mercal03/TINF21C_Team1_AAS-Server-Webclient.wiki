@@ -195,8 +195,13 @@ The following test object will be examined:
 | Test Data |  |  |  | |
 | ID: | TD-003 |  |  | |
 | Dataset | Equivalence class | Search strings | Expected result | Actual result | |
-|  |  |  |  | |
-|  |  |  |  | |
+| 1 | String at beginning of asset | “aas” | [AAS_Type_CD55B20_50,AAS_Type_JSY205220,AAS_Demo_4WRPEH6,AAS_Demo_CytroPac,AAS_R412026837,AAS_R481712899,AAS_Type_SPAU-P10R-T-G18M-L-PNLK-PNVBA-M8D,AAS_Type_VUVS-L25-M52-AD-G14-F8-1C1,AAS_Type_DSBC-63-125-PPVA-N3] | [AAS_Type_CD55B20_50,AAS_Type_JSY205220,AAS_Demo_4WRPEH6,AAS_Demo_CytroPac,AAS_R412026837,AAS_R481712899,AAS_Type_SPAU-P10R-T-G18M-L-PNLK-PNVBA-M8D,AAS_Type_VUVS-L25-M52-AD-G14-F8-1C1,AAS_Type_DSBC-63-125-PPVA-N3] PASS |
+| 2 | Substring in the middle of asset | “filter” | [ARGO-HYTOS Filter Element EXAPOR MAX3,ARGO_HYTOS_Return_Filter_ES075] | [ARGO-HYTOS Filter Element EXAPOR MAX3,ARGO_HYTOS_Return_Filter_ES075] PASS |
+| 3 | Numbers | "7" | [ARGO_HYTOS_Return_Filter_ES075,AAS_R412026837,AAS_R481712899] | [ARGO_HYTOS_Return_Filter_ES075,AAS_R412026837,AAS_R481712899] PASS |
+| 4 | Special Characters | "-" | [ARGO-HYTOS Filter Element EXAPOR MAX3,Parker_HMI-2203250342054_HGDK8HU,AAS_Type_SPAU-P10R-T-G18M-L-PNLK-PNVBA-M8D,AAS_Type_VUVS-L25-M52-AD-G14-F8-1C1,AAS_Type_DSBC-63-125-PPVA-N3] | [ARGO-HYTOS Filter Element EXAPOR MAX3,Parker_HMI-2203250342054_HGDK8HU,AAS_Type_SPAU-P10R-T-G18M-L-PNLK-PNVBA-M8D,AAS_Type_VUVS-L25-M52-AD-G14-F8-1C1,AAS_Type_DSBC-63-125-PPVA-N3] PASS |
+| 5 | Exact name of asset | “ARGO-HYTOS Filter Element EXAPOR MAX3” | [ARGO-HYTOS Filter Element EXAPOR MAX3] | [ARGO-HYTOS Filter Element EXAPOR MAX3] PASS | 
+| 6 | Search string with no results | "abcd" | [] + Error warning | [] + “No entries found”-warning PASS |
+| 7 | Empty string | "" | *All assets* (compare TD-002, dataset 1, expected result) | All assets shown PASS |
 | Tester: | Tom Engelmann |  |  | |
 | Date: | 10.05.2023 |  |  | |
 | Test case result: | PASS |  |  | |
