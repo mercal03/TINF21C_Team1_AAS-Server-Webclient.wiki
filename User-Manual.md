@@ -16,3 +16,8 @@ Additionally you have to install the plugin „Moesif Origin & CORS Changer“ w
 |Moesif Origin & CORS Changer|Google Chrome|https://chrome.google.com/webstore/detail/moesif-origin-cors-change/digfbfaphojjndkpccljibejjbppifbc|
 |Moesif Origin & CORS Changer|Mozilla Firefox|https://addons.mozilla.org/de/firefox/addon/moesif-origin-cors-changer1/|
 |Allow CORS: Access-Control-Allow-Origin|Microsoft Edge|https://microsoftedge.microsoft.com/addons/detail/allow-cors-accesscontro/bhjepjpgngghppolkjdhckmnfphffdag?refid=bingshortanswers|
+
+After installing the plugin make sure to turn it on while using the web-tool and afterwards turn it off again for security reasons.
+
+![image](https://github.com/mercal03/TINF21C_Team1_AAS-Server-Webclient/assets/96551244/ecec7b5a-7b98-4fdc-9a68-5982e42b77ae)
+
