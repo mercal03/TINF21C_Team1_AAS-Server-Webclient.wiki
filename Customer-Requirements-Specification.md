@@ -18,7 +18,7 @@
     - [\<BP.001\>: Find digital twin](#bp001-find-digital-twin)
   - [Use Cases](#use-cases)
     - [\<UC.001\>: Add AAS-Server](#uc001-add-aas-server)
-    - [\<UC.002\>: Delete AAS-Server](#uc002-delete-aas-server)
+    - [\<UC.002\>: Remove AAS-Server](#uc002-remove-aas-server)
     - [\<UC.003\>: Browse through digital twins](#uc003-browse-through-digital-twins)
     - [\<UC.004\>: Display digital twin](#uc004-display-digital-twin)
     - [\<UC.005\>: Search for digital twin](#uc005-search-for-digital-twin)
@@ -65,10 +65,10 @@ The following business processes, use cases and features shall be supported by t
 ###
 
 ## Use Cases
-<img src="https://github.com/mercal03/TINF21C_Team1_AAS-Server-Webclient/assets/67066312/fc90d461-aab9-446b-980f-a5ef080090f6" height=300>
-
+![image](https://github.com/mercal03/TINF21C_Team1_AAS-Server-Webclient/assets/96415268/b8a02e44-5b89-4827-8078-27bdefb9e9e6)
+_Figure 1: Use case diagram_
 ### \<UC.001\>: Add AAS-Server
-<img src="https://github.com/mercal03/TINF21C_Team1_AAS-Server-Webclient/assets/67066312/003b0259-6705-4efa-8c9a-f456938f1c69" height=300>
+![image](https://github.com/mercal03/TINF21C_Team1_AAS-Server-Webclient/assets/96415268/1d29168d-a2d5-4fe2-9e1f-67c29e71eb02)
 
 | Related Business Process: | \<BP.001\>: Find digital twin |
 | --- | --- |
@@ -79,9 +79,9 @@ The following business processes, use cases and features shall be supported by t
 | Involved Users: | Every end-user of the application. |
 | Triggering Event: | When the user presses "new AAS-Server" on the webpage, enters the URL and presses "Save". |
 
-### \<UC.002\>: Delete AAS-Server
+### \<UC.002\>: Remove AAS-Server
 
-<img src="https://github.com/mercal03/TINF21C_Team1_AAS-Server-Webclient/assets/67066312/a686133a-5c45-4353-b785-09ae5f53a208" height=300>
+![image](https://github.com/mercal03/TINF21C_Team1_AAS-Server-Webclient/assets/96415268/15373f96-e646-438e-a5e7-9536fb49ce09)
 
 | Related Business Process: | \<BP.001\>: Find digital twin |
 | --- | --- |
@@ -94,7 +94,7 @@ The following business processes, use cases and features shall be supported by t
 
 ### \<UC.003\>: Browse through digital twins
 
-<img src="https://github.com/mercal03/TINF21C_Team1_AAS-Server-Webclient/assets/67066312/46eee0e4-c24a-4307-b874-a710463128a6" height=300>
+![image](https://github.com/mercal03/TINF21C_Team1_AAS-Server-Webclient/assets/96415268/63f08093-338d-4a93-a1b3-6235f922a96e)
  
 | Related Business Process: | \<BP.001\>: Find digital twin |
 | --- | --- |
@@ -109,7 +109,7 @@ The following business processes, use cases and features shall be supported by t
 
 ### \<UC.004\>: Display digital twin
 
-<img src="https://github.com/mercal03/TINF21C_Team1_AAS-Server-Webclient/assets/67066312/d68b74a4-fd6f-4550-bcc6-2125c497d1fc" height=300>
+![image](https://github.com/mercal03/TINF21C_Team1_AAS-Server-Webclient/assets/96415268/4fd0d727-f699-4b7d-b635-a76e899f7c05)
 
 | Related Business Process: | \<BP.001\>: Find digital twin |
 | --- | --- |
@@ -122,7 +122,7 @@ The following business processes, use cases and features shall be supported by t
 
 ### \<UC.005\>: Search for digital twin
 
-<img src="https://github.com/mercal03/TINF21C_Team1_AAS-Server-Webclient/assets/67066312/b7957541-6ce4-45d1-95a3-c0a6c79f4f90" height=300>
+![image](https://github.com/mercal03/TINF21C_Team1_AAS-Server-Webclient/assets/96415268/bf40f2ef-16aa-44c1-9e1b-ebc017932999)
 
 | Related Business Process: | \<BP.001\>: Find digital twin |
 | --- | --- |
@@ -135,7 +135,7 @@ The following business processes, use cases and features shall be supported by t
 
 ### \<UC.006\>: Filter entries
 
-<img src="https://github.com/mercal03/TINF21C_Team1_AAS-Server-Webclient/assets/67066312/20584b87-b1ff-43c0-b166-bc946e43b45e" height=300>
+![image](https://github.com/mercal03/TINF21C_Team1_AAS-Server-Webclient/assets/96415268/83f22913-740e-4d2a-b0eb-16a3fbd095ec)
 
 | Related Business Process: | \<BP.001\>: Find digital twin |
 | --- | --- |
@@ -148,7 +148,7 @@ The following business processes, use cases and features shall be supported by t
 
 ### \<UC.007\>: Sort entries
 
-<img src="https://github.com/mercal03/TINF21C_Team1_AAS-Server-Webclient/assets/67066312/6bbbfd63-2ceb-4809-a104-4a4c80b34813" height=300>
+![image](https://github.com/mercal03/TINF21C_Team1_AAS-Server-Webclient/assets/96415268/0fb7e13a-d47b-4fcd-a039-0497848950ea)
 
 | _Related Business Process:_ | _\<BP.00_1_\>: Find digital twin_ |
 | --- | --- |
