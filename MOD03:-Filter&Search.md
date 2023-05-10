@@ -39,7 +39,7 @@ The user can search for digital twins by entering the name of the asset.
 # 4 Analysis
 # 5 Design
 # 6 Implementation
-All functions are implemented with java script. T.b.d. 
+All functions are implemented with java script.
 ## /LF60/ Sort by year
 Filtering by year is done via a dropdown menu. The user selects the type of sorting in the dropdown menu. "Oldest first" or "Newest first". With this input, the assets are sorted by year in ascending or descending order and then output. Since there are also assets without dates, they are appended below the sorted array.
 ## /LF70/ Filter for manufacturer
