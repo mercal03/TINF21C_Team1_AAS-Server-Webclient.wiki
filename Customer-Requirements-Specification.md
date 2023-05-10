@@ -95,7 +95,7 @@ The following business processes, use cases and features shall be supported by t
 ### \<UC.003\>: Browse through digital twins
 
 <img src="https://github.com/mercal03/TINF21C_Team1_AAS-Server-Webclient/assets/67066312/46eee0e4-c24a-4307-b874-a710463128a6" height=300>
-
+ 
 | Related Business Process: | \<BP.001\>: Find digital twin |
 | --- | --- |
 | Use Cases Objective: | The digital twins are displayed alphabetically sorted on the webpage. The user can scroll through them. |
