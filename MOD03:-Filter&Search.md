@@ -7,6 +7,7 @@
 | 0.3 | 09.05.2023 | Severin Helms  | Add User view|
 | 0.4 | 10.05.2023 | Severin Helms  | Add Requirements |
 | 0.5 | 10.05.2023 | Severin Helms  | Add Implementation |
+| 0.6 | 10.05.2023 | Samara Dominik | Enhance Scope, add Glossary |
 
 
 # Table of contents
@@ -22,8 +23,10 @@
 - [7 Module Tests](#7-Module-Tests)
 
 # 1 Scope
- This module focuses on searching and filtering assets by user input. 
+The scope of this module is to enable users to efficiently search and filter assets based on their specific input criteria. 
 # 2 Glossary
+* AAS: Asset Administration Shell
+* AASX: file format to store an asset
 # 3 Module Requirements
 ## 3.1 User View
 Once the user has entered the site and loaded a server, there is the possibility to filter by year and manufacturer name or search directly for an asset using a search box. If the user clicks on the year filtering, a drop-down menu with sorting options opens. If the user clicks on the manufacturer name, a drop-down menu also opens with the selection of the Manufacturer-Name.
