@@ -9,6 +9,7 @@
 | 0.5 | 10.05.2023 | Severin Helms  | Add Implementation |
 | 0.6 | 10.05.2023 | Samara Dominik | Enhance Scope, add Glossary |
 | 0.7 | 10.05.2023 | Samara Dominik | Added Design |
+| 0.8 | 10.05.2023 | Martin Rittmann | Add Module Context, Analysis |
 
 
 # Table of contents
@@ -38,9 +39,15 @@ The user should be able to sort the displayed assets by manufacturer year.
 The user should be able to filter the assets by manufacturer.
 ### /REQ80/ Search for digital twin
 The user can search for digital twins by entering the name of the asset.
+### /NF30/ Efficiency
+The webpage shall add servers and apply filters in the fastest way possible as well as the user being able to find desired results with the lowest possible amount of steps.
+### /NF40/ Usability
+A user searching a specific product shall find that product as fast as possible, intuitively know how the webpage works and there shall be enough online documentation for new users. No further training or experience is required.
 
 ## 3.3 Module Context
+This modules responsibility is the processing of data. After loading the data from a server in MOD01 and adding the data to the GUI in MOD02, this module shall now deliver the possibility for the user to find data more easily and therefore limit the entries shown in the application by applying filter and search parameters. Also a sort functionality shall be implemented to find the latest and oldest assets on the server.
 # 4 Analysis
+This module delivers the functionality to filter, sort and search the data of the previously loaded server. More precisely this module has three functions, filtering by manufacturer, sorting by manufacturing year and limiting the list of assets by searching for text values. These functions serve the usability and main goal of the project to speed up the finding of assets in a big list.
 # 5 Design
 The filtering, sorting, and search functionalities are all positioned in a separated bar below the Webclient-header. This ensures quick and easy access for users.The filtering for manufacturer and sorting by year features have own drop-down menus, providing users with a efficient selection process.
 The search bar is equipped with input assistance, additionally, an extra button allows users to delete their search query directly, eliminating the need to manually erase the entire entry.
