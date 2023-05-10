@@ -54,7 +54,7 @@ Technical Documentation: Tom Engelmann ([inf21010@lehre.dhbw-stuttgart.de](mailt
 - [3 Test objects](#3-Test-objects)
 - [4 Test cases](#4-Test-cases)
   * [4.1 Test suite TS-Server](#41-Test-suite-TS-Server)
-    *[4.1.1 Hello](#411-hello) 
+    * [4.1.1 Hello](#411-hello) 
   * [4.2 Test suite TS-Asset](#42-Test-suite-TS-Asset)
 
 # 1.	Scope
