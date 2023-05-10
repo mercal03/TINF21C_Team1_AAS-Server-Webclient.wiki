@@ -20,14 +20,14 @@
   - [\<UC.005\>: Filter for manufacturer](#uc005-filter-for-manufacturer)
   - [\<UC.006\>: Sort by year](#uc006-sort-by-year)
 - [Product Requirements](#product-requirements)
-  - [/LF10/ Import Server](#lf10-import-server)
-  - [/LF20/ Server validation](#lf20-server-validation)
-  - [/LF30/ Error handling](#lf30-error-handling)
-  - [/LF40/ Display content in a clear way](#lf40-display-content-in-a-clear-way)
-  - [/LF50/ Display digital twin](#lf50-display-digital-twin)
-  - [/LF60/ Sort by year](#lf60-sort-by-year)
-  - [/LF70/ Filter for manufacturer](#lf70-filter-for-manufacturer)
-  - [/LF80/ Search for digital twin](#lf80-search-for-digital-twin)
+  - [/REQ10/ Import Server](#lf10-import-server)
+  - [/REQ20/ Server validation](#lf20-server-validation)
+  - [/REQ30/ Error handling](#lf30-error-handling)
+  - [/REQ40/ Display content in a clear way](#lf40-display-content-in-a-clear-way)
+  - [/REQ50/ Display digital twin](#lf50-display-digital-twin)
+  - [/REQ60/ Sort by year](#lf60-sort-by-year)
+  - [/REQ70/ Filter for manufacturer](#lf70-filter-for-manufacturer)
+  - [/REQ80/ Search for digital twin](#lf80-search-for-digital-twin)
 - [Non-functional Requirements](#non-functional-requirements)
   - [/NF10/ GUI](#nf10-gui)
   - [/NF20/ Browser](#nf20-browser)
@@ -128,7 +128,7 @@ The Asset Administration Shell (AAS) is the Standard for modelling digital twins
 
 The following functions should be implemented in the applications.
 
-## /LF10/ Import Server
+## /REQ10/ Import Server
 
 The webpage should be able to import a server by its URL and display its content.
 
@@ -136,7 +136,7 @@ The webpage should be able to import a server by its URL and display its content
 | --- | --- |
 | Server URL | JSON containing the AAS data |
 
-## /LF20/ Server validation
+## /REQ20/ Server validation
 
 The system shall be able to detect false server-URLs when adding a new server and throw an error to the user.
 
@@ -144,7 +144,7 @@ The system shall be able to detect false server-URLs when adding a new server an
 | --- | --- |
 | Wrong Server URL | Error message |
 
-## /LF30/ Error handling
+## /REQ30/ Error handling
 
 The system shall be able to handle errors (no entries found, unexpected errors, false server-URL, …) and throw an error to the user.
 
@@ -152,7 +152,7 @@ The system shall be able to handle errors (no entries found, unexpected errors, 
 | --- | --- |
 | Unexpected Input | Error message |
 
-## /LF40/ Display content in a clear way
+## /REQ40/ Display content in a clear way
 
 The entries including the digital twins are shown in a clear and readable way as a list one entry under the other.
 
@@ -160,7 +160,7 @@ The entries including the digital twins are shown in a clear and readable way as
 | --- | --- |
 | Server URL | List of AAS items |
 
-## /LF50/ Display digital twin
+## /REQ50/ Display digital twin
 
 The user should be able to see more information about the digital twin.
 
@@ -168,7 +168,7 @@ The user should be able to see more information about the digital twin.
 | --- | --- |
 | Click on an asset | listed information |
 
-## /LF60/ Sort by year
+## /REQ60/ Sort by year
 
 The user should be able to sort the displayed assets by manufacturer year.
 
@@ -176,7 +176,7 @@ The user should be able to sort the displayed assets by manufacturer year.
 | --- | --- |
 | Selected sorting direction (oldest/newest first) | Sorted list of AAS items |
 
-## /LF70/ Filter for manufacturer
+## /REQ70/ Filter for manufacturer
 
 The user should be able to filter the assets by manufacturer.
 
@@ -184,7 +184,7 @@ The user should be able to filter the assets by manufacturer.
 | --- | --- |
 | Manufacturer name | List of AAS items only by the specific manufacturer. |
 
-## /LF80/ Search for digital twin
+## /REQ80/ Search for digital twin
 
 The user can search for digital twins by entering the name of the asset.
 
