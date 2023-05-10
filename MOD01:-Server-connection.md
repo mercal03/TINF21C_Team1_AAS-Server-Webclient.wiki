@@ -20,7 +20,7 @@
 - [7 Module Tests](#7-Module-Tests)
 
 # 1 Scope
-Our Webclient is a surface to display Asset data coming from an AASX servers. As such, it is essential to provide functionality for adding servers and loading their respective data.
+Our Webclient is a surface to display Asset data coming from an AASX servers. As such, it is essential to provide the functionality for adding and building a connection to servers, as well as loading their respective data.
 # 2 Glossary
 * AAS: Asset Administration Shell
 * AASX: file format to store an asset
