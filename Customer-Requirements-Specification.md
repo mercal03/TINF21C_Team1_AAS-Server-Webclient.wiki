@@ -65,10 +65,16 @@ The following business processes, use cases and features shall be supported by t
 ###
 
 ## Use Cases
+
 ![image](https://github.com/mercal03/TINF21C_Team1_AAS-Server-Webclient/assets/96415268/b8a02e44-5b89-4827-8078-27bdefb9e9e6)
+
 _Figure 1: Use case diagram_
+
 ### \<UC.001\>: Add AAS-Server
+
 ![image](https://github.com/mercal03/TINF21C_Team1_AAS-Server-Webclient/assets/96415268/1d29168d-a2d5-4fe2-9e1f-67c29e71eb02)
+
+_Figure 2: Add server activity diagram_
 
 | Related Business Process: | \<BP.001\>: Find digital twin |
 | --- | --- |
@@ -83,6 +89,8 @@ _Figure 1: Use case diagram_
 
 ![image](https://github.com/mercal03/TINF21C_Team1_AAS-Server-Webclient/assets/96415268/15373f96-e646-438e-a5e7-9536fb49ce09)
 
+_Figure 3: Remove server activity diagram_
+
 | Related Business Process: | \<BP.001\>: Find digital twin |
 | --- | --- |
 | Use Cases Objective: | Deleting a prior added AAS-Server and its content from the webpage. |
@@ -95,6 +103,8 @@ _Figure 1: Use case diagram_
 ### \<UC.003\>: Browse through digital twins
 
 ![image](https://github.com/mercal03/TINF21C_Team1_AAS-Server-Webclient/assets/96415268/63f08093-338d-4a93-a1b3-6235f922a96e)
+
+_Figure 4: Browse digital twins activity diagram_
  
 | Related Business Process: | \<BP.001\>: Find digital twin |
 | --- | --- |
@@ -111,6 +121,8 @@ _Figure 1: Use case diagram_
 
 ![image](https://github.com/mercal03/TINF21C_Team1_AAS-Server-Webclient/assets/96415268/4fd0d727-f699-4b7d-b635-a76e899f7c05)
 
+_Figure 5: Display digital twin activity diagram_
+
 | Related Business Process: | \<BP.001\>: Find digital twin |
 | --- | --- |
 | Use Cases Objective: | User can see the information of a specific digital twin |
@@ -123,6 +135,8 @@ _Figure 1: Use case diagram_
 ### \<UC.005\>: Search for digital twin
 
 ![image](https://github.com/mercal03/TINF21C_Team1_AAS-Server-Webclient/assets/96415268/bf40f2ef-16aa-44c1-9e1b-ebc017932999)
+
+_Figure 6: Search for digital twin activity diagram_
 
 | Related Business Process: | \<BP.001\>: Find digital twin |
 | --- | --- |
@@ -137,6 +151,8 @@ _Figure 1: Use case diagram_
 
 ![image](https://github.com/mercal03/TINF21C_Team1_AAS-Server-Webclient/assets/96415268/83f22913-740e-4d2a-b0eb-16a3fbd095ec)
 
+_Figure 7: Filter entries activity diagram_
+
 | Related Business Process: | \<BP.001\>: Find digital twin |
 | --- | --- |
 | Use Cases Objective: | Filter all content on the webpage to only show assets of one manufacturer name. |
@@ -149,6 +165,8 @@ _Figure 1: Use case diagram_
 ### \<UC.007\>: Sort entries
 
 ![image](https://github.com/mercal03/TINF21C_Team1_AAS-Server-Webclient/assets/96415268/0fb7e13a-d47b-4fcd-a039-0497848950ea)
+
+_Figure 8: Sort entries activity diagram_
 
 | _Related Business Process:_ | _\<BP.00_1_\>: Find digital twin_ |
 | --- | --- |
