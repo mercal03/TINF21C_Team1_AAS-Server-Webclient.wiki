@@ -69,14 +69,14 @@ The following requirements must be verified through the testing process. The tab
 
 | Requirement ID | Functionality | Priority | Test suite ID |
 | --- | --- | --- | --- |
-| LF10: Import Server | Import a server by its URL and display its content | A | TC-SERVER-IMPORT-001, TC-SERVER-SWITCH-002, TC-SERVER-LOAD-003 |
-| LF20: Server Validation | Detect false server-URLs and throw errors | A | TC-SERVER-IMPORT-001 |
-| LF30: Error Handling | Handle and report errors like no entries found, unexpected errors, etc. | B | TC-SERVER-IMPORT-001, TC-SERVER-SWITCH-002, TC-SERVER-LOAD-003, TC-ASSET-SEARCH-002 |
-| LF40: Display content in a clear way | Display all contents in a clear and readable way | A | TC-ASSET-BROWSE-001, TC-SERVER-IMPORT |
-| LF50: Display digital twin | Display more detailed information about individual assets/digital twins | A | TC-ASSET-BROWSE-001 |
-| LF60: Sort by year | Sort the displayed assets by manufacturer year | A | TC-ASSET-SORT-004 |
-| LF70: Filter for manufacturer | Filter the displayed assets by manufacturer | A | TC-ASSET-FILTER-003 |
-| LF80: Search for digital twin | Search for asset/digital twin by name | A | TC-ASSET-SEARCH-002 |
+| REQ10: Import Server | Import a server by its URL and display its content | A | TC-SERVER-IMPORT-001, TC-SERVER-SWITCH-002, TC-SERVER-LOAD-003 |
+| REQ20: Server Validation | Detect false server-URLs and throw errors | A | TC-SERVER-IMPORT-001 |
+| REQ30: Error Handling | Handle and report errors like no entries found, unexpected errors, etc. | B | TC-SERVER-IMPORT-001, TC-SERVER-SWITCH-002, TC-SERVER-LOAD-003, TC-ASSET-SEARCH-002 |
+| REQ40: Display content in a clear way | Display all contents in a clear and readable way | A | TC-ASSET-BROWSE-001, TC-SERVER-IMPORT |
+| REQ50: Display digital twin | Display more detailed information about individual assets/digital twins | A | TC-ASSET-BROWSE-001 |
+| REQ60: Sort by year | Sort the displayed assets by manufacturer year | A | TC-ASSET-SORT-004 |
+| REQ70: Filter for manufacturer | Filter the displayed assets by manufacturer | A | TC-ASSET-FILTER-003 |
+| REQ80: Search for digital twin | Search for asset/digital twin by name | A | TC-ASSET-SEARCH-002 |
 
 # 3 Overall strategy and approach
 
@@ -175,7 +175,7 @@ Testcases and test suites will be named after the following structure:
 | --- | --- |
 | **ID:** | TC-SERVER-IMPORT-001 |
 | **Name:** | Import server by URL |
-| **Req.-ID:** | LF10, LF20, LF30, LF40 |
+| **Req.-ID:** | REQ10, REQ20, REQ30, REQ40 |
 | **Description:** | The test case verifies the correct functionality of the import of an AAS-server by its URL. It verifies the display of an error message in case the given URL is incorrect.The test case uses the test data from table TD-001.The test set up consists of a computer, with an active internet connection and a working browser. |
 
 | **Test steps** |||
@@ -191,7 +191,7 @@ Testcases and test suites will be named after the following structure:
 | --- | --- |
 | **ID:** | TC-SERVER-SWITCH-002 |
 | **Name:** | Switch out servers |
-| **Req.-ID:** | LF10, LF30 |
+| **Req.-ID:** | REQ10, REQ30 |
 | **Description:** | The test case verifies the correct functionality of switching out a currently used server with another one. It verifies the display of an error message in case the given URL is incorrect.The test case uses the predefined server-URLs that are already provided within the application itself as test data.The test set up consists of a computer, with an active internet connection and a working browser. |
 
 | **Test steps** |||
@@ -207,7 +207,7 @@ Testcases and test suites will be named after the following structure:
 | --- | --- |
 | **ID:** | TC-SERVER-LOAD-003 |
 | **Name:** | Display all assets of server |
-| **Req.-ID:** | LF10, LF30 |
+| **Req.-ID:** | REQ10, REQ30 |
 | **Description:** | The test case verifies the correct functionality of displaying all assets which are contained in the currently used server. The test case uses the server-URL specified in TD-002The test set up consists of a computer, with an active internet connection and a working browser. |
 
 | **Test steps** |||
@@ -224,7 +224,7 @@ Testcases and test suites will be named after the following structure:
 | --- | --- |
 | **ID:** | TC-ASSET-BROWSE-001 |
 | **Name:** | Browse through different assets |
-| **Req.-ID:** | LF40, LF50 |
+| **Req.-ID:** | REQ40, REQ50 |
 | **Description:** | The test case verifies the correct functionality of selecting one of the displayed assets to see more information about it.The test set up consists of a computer, with an active internet connection and a working browser. Additionally, the application must already have a working connection to an AAS-Server, meaning that its different assets are already loaded on to the left side of the screen. |
 
 | **Test steps** |||
@@ -240,7 +240,7 @@ Testcases and test suites will be named after the following structure:
 | --- | --- |
 | **ID:** | TC-ASSET-SEARCH-002 |
 | **Name:** | Search for asset by name |
-| **Req.-ID:** | LF80, LF30 |
+| **Req.-ID:** | REQ80, REQ30 |
 | **Description:** | The test case verifies the correct functionality of searching for specific assets by their name or by a substring of their name.For testing, the inputs and expected results from the TD-003 table are used. As not all possible search inputs can be tested, those are categorized by several equivalence classes that are supposed to cover and represent all major groups of input possibilities.The test set up consists of a computer, with an active internet connection and a working browser. Additionally, the application must already have a working connection to an AAS-Server, meaning that its different assets are already loaded on to the left side of the screen. In this case the server URL provided in TD-003 must be used to verify all the results. |
 
 | **Test steps** |||
@@ -258,7 +258,7 @@ Testcases and test suites will be named after the following structure:
 | --- | --- |
 | **ID:** | TC-ASSET-FILTER-003 |
 | **Name:** | Filter for asset by manufacturer name |
-| **Req.-ID:** | LF70 |
+| **Req.-ID:** | REQ70 |
 | **Description:** | The test case verifies the correct functionality of filtering for specific assets by the name of their manufacturer.The test set up consists of a computer, with an active internet connection and a working browser. Additionally, the application must already have a working connection to an AAS-Server, meaning that its different assets are already loaded on to the left side of the screen. |
 
 | **Test steps** |||
@@ -274,7 +274,7 @@ Testcases and test suites will be named after the following structure:
 | --- | --- |
 | **ID:** | TC-ASSET-SORT-004 |
 | **Name:** | Sort assets by their manufacturing year |
-| **Req.-ID:** | LF60 |
+| **Req.-ID:** | REQ60 |
 | **Description:** | The test case verifies the correct functionality of sorting the assets by the year of their manufacturing.The test set up consists of a computer, with an active internet connection and a working browser. Additionally, the application must already have a working connection to an AAS-Server, meaning that its different assets are already loaded on to the left side of the screen. |
 
 | **Test steps** |||
