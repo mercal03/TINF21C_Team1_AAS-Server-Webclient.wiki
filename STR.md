@@ -170,9 +170,33 @@ The following test object will be examined:
 | Test steps |  |  |  |
 | Step | Action | Expected result | Actual result |
 | 1 | Move cursor to the left side of the screen onto the asset view and start scrolling up and down | The asset view scrolls up and down and reveals all assets that are available. | The preview of the assets does scroll up and down with the mouse wheel  |
-| 2 | Click on one of the assets | The space on the right side fills up with a more detailed view of the selected asset, providing an image (if available), its name, as well as information about all the sub models, which can be expanded and collapsed. | Detailed view with its information appeared. Image appeared.
-Expand and collapse functionality worked. |
+| 2 | Click on one of the assets | The space on the right side fills up with a more detailed view of the selected asset, providing an image (if available), its name, as well as information about all the sub models, which can be expanded and collapsed. | Detailed view with its information appeared. Image appeared. Expand and collapse functionality worked. |
 | 3 | Click on a different asset | The information about the old asset is replaced by the detailed view about the new asset. All information is replaced. | The detailed view changed to the new asset. Information was updated |
 | Tester: | Tom Engelmann |  |  |
 | Date: | 10.05.2023 |  |  |
 | Test case result: | PASS |  |  |
+
+### 4.2.2.	TC-Asset-Search-002 (Search for asset by name)
+
+|  |  |  |  | |
+| --- | --- | --- | --- | ---|
+| Test case |  |  |  | |
+| ID: | TC-ASSET-SEARCH-002 |  |  | |
+| Name: | Search for asset by name |  |  | |
+| Req.-ID: | REQ80, REQ30 |  |  | |
+| Description: | The test case verifies the correct functionality of searching for specific assets by their name or by a substring of their name. For testing, the inputs and expected results from the TD-003 table are used. As not all possible search inputs can be tested, those are categorized by several equivalence classes that are supposed to cover and represent all major groups of input possibilities. The test set up consists of a computer, with an active internet connection and a working browser. Additionally, the application must already have a working connection to an AAS-Server, meaning that its different assets are already loaded on to the left side of the screen. In this case the server URL provided in TD-003 must be used to verify all the results. |  |  | |
+| Test steps |  |  |  | |
+| Step | Action | Expected result | Actual result | |
+| 1 | Click on the search text input field within the filter bar above the assets and start typing in a name. | Below the search field an autocomplete field appears with all assets that start with the same characters as the input. | Input into text input field worked. Autocomplete functionality worked | |
+| 2 | Select one of the autocomplete suggestions | All assets except the chosen one disappear. | All assets in the preview disappeared except for the chosen one | |
+| 3 | Click on the cross next to the search input field | The search field is empty and all assets are displayed again. | Text  input field was cleared. All assets are shown again in the preview | |
+| 4 | Click on the search text input field again | / |  | |
+| 5 | Type in the different search strings that are provided in TD-003 and click on the search icon | The assets that are specified in the expected results section of TD-003 for each input string are displayed. In case of an error, next to the search field, a error message appears. | After input of the URL listed in TD-003 the expected result is equivalent to the actual result | |
+| Test Data |  |  |  | |
+| ID: | TD-003 |  |  | |
+| Dataset | Equivalence class | Search strings | Expected result | Actual result | |
+|  |  |  |  | |
+|  |  |  |  | |
+| Tester: | Tom Engelmann |  |  | |
+| Date: | 10.05.2023 |  |  | |
+| Test case result: | PASS |  |  | |
