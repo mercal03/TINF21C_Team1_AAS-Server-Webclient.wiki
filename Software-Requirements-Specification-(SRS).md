@@ -20,7 +20,7 @@
   - [\<UC.005\>: Filter for manufacturer](#uc005-filter-for-manufacturer)
   - [\<UC.006\>: Sort by year](#uc006-sort-by-year)
 - [Product Requirements](#product-requirements)
-  - [/REQ10/ Import Server](#lf10-import-server)
+  - [/REQ10/ Import Server](#req10-import-server)
   - [/REQ20/ Server validation](#lf20-server-validation)
   - [/REQ30/ Error handling](#lf30-error-handling)
   - [/REQ40/ Display content in a clear way](#lf40-display-content-in-a-clear-way)
